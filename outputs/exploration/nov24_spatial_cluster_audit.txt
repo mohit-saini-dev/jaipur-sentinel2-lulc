@@ -1,0 +1,384 @@
+NOVEMBER 24 — SPATIAL CLUSTER AUDIT
+============================================================================
+Connectivity: 8-neighbour (diagonal adjacency included).
+One SCL pixel = 20 m x 20 m = 400 m² = 0.04 ha.
+Clusters are computed separately for each overlap pair and zone.
+
+REK-REL | Zone 13 | 2->4
+  Unique disagreement pixels: 4
+  Connected components: 4
+  Singleton components: 4 (100.00% of components)
+  Pixels in clusters >=2: 0 (0.00% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 1 pixels (0.04 ha)
+  Largest 10 cluster sizes: [1, 1, 1, 1]
+
+REK-REL | Zone 13 | 2->5
+  Unique disagreement pixels: 491
+  Connected components: 31
+  Singleton components: 4 (12.90% of components)
+  Pixels in clusters >=2: 487 (99.19% of pixels)
+  Pixels in clusters >=5: 481 (97.96% of pixels)
+  Pixels in clusters >=10: 435 (88.59% of pixels)
+  Largest cluster: 99 pixels (3.96 ha)
+  Largest 10 cluster sizes: [99, 35, 35, 33, 25, 21, 21, 20, 20, 19]
+
+REK-REL | Zone 13 | 4->5
+  Unique disagreement pixels: 124
+  Connected components: 123
+  Singleton components: 122 (99.19% of components)
+  Pixels in clusters >=2: 2 (1.61% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 2 pixels (0.08 ha)
+  Largest 10 cluster sizes: [2, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+REK-REL | Zone 13 | 5->4
+  Unique disagreement pixels: 131
+  Connected components: 131
+  Singleton components: 131 (100.00% of components)
+  Pixels in clusters >=2: 0 (0.00% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 1 pixels (0.04 ha)
+  Largest 10 cluster sizes: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+REK-REL | Zone 13 | ALL
+  Unique disagreement pixels: 750
+  Connected components: 284
+  Singleton components: 255 (89.79% of components)
+  Pixels in clusters >=2: 495 (66.00% of pixels)
+  Pixels in clusters >=5: 485 (64.67% of pixels)
+  Pixels in clusters >=10: 439 (58.53% of pixels)
+  Largest cluster: 100 pixels (4.00 ha)
+  Largest 10 cluster sizes: [100, 37, 35, 33, 25, 22, 21, 20, 20, 19]
+
+REK-RFK | Zone 13 | 2->4
+  Unique disagreement pixels: 3
+  Connected components: 2
+  Singleton components: 1 (50.00% of components)
+  Pixels in clusters >=2: 2 (66.67% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 2 pixels (0.08 ha)
+  Largest 10 cluster sizes: [2, 1]
+
+REK-RFK | Zone 13 | 2->5
+  Unique disagreement pixels: 307
+  Connected components: 11
+  Singleton components: 1 (9.09% of components)
+  Pixels in clusters >=2: 306 (99.67% of pixels)
+  Pixels in clusters >=5: 306 (99.67% of pixels)
+  Pixels in clusters >=10: 306 (99.67% of pixels)
+  Largest cluster: 99 pixels (3.96 ha)
+  Largest 10 cluster sizes: [99, 45, 39, 25, 21, 21, 20, 13, 12, 11]
+
+REK-RFK | Zone 13 | 4->5
+  Unique disagreement pixels: 6
+  Connected components: 6
+  Singleton components: 6 (100.00% of components)
+  Pixels in clusters >=2: 0 (0.00% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 1 pixels (0.04 ha)
+  Largest 10 cluster sizes: [1, 1, 1, 1, 1, 1]
+
+REK-RFK | Zone 13 | 5->4
+  Unique disagreement pixels: 15
+  Connected components: 15
+  Singleton components: 15 (100.00% of components)
+  Pixels in clusters >=2: 0 (0.00% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 1 pixels (0.04 ha)
+  Largest 10 cluster sizes: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+REK-RFK | Zone 13 | ALL
+  Unique disagreement pixels: 331
+  Connected components: 32
+  Singleton components: 22 (68.75% of components)
+  Pixels in clusters >=2: 309 (93.35% of pixels)
+  Pixels in clusters >=5: 309 (93.35% of pixels)
+  Pixels in clusters >=10: 309 (93.35% of pixels)
+  Largest cluster: 99 pixels (3.96 ha)
+  Largest 10 cluster sizes: [99, 45, 41, 25, 22, 21, 20, 13, 12, 11]
+
+REK-RFL | Zone 13 | 2->4
+  Unique disagreement pixels: 1
+  Connected components: 1
+  Singleton components: 1 (100.00% of components)
+  Pixels in clusters >=2: 0 (0.00% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 1 pixels (0.04 ha)
+  Largest 10 cluster sizes: [1]
+
+REK-RFL | Zone 13 | 2->5
+  Unique disagreement pixels: 268
+  Connected components: 10
+  Singleton components: 1 (10.00% of components)
+  Pixels in clusters >=2: 267 (99.63% of pixels)
+  Pixels in clusters >=5: 267 (99.63% of pixels)
+  Pixels in clusters >=10: 267 (99.63% of pixels)
+  Largest cluster: 99 pixels (3.96 ha)
+  Largest 10 cluster sizes: [99, 45, 25, 21, 21, 20, 13, 12, 11, 1]
+
+REK-RFL | Zone 13 | 4->5
+  Unique disagreement pixels: 10
+  Connected components: 10
+  Singleton components: 10 (100.00% of components)
+  Pixels in clusters >=2: 0 (0.00% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 1 pixels (0.04 ha)
+  Largest 10 cluster sizes: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+REK-RFL | Zone 13 | 5->4
+  Unique disagreement pixels: 11
+  Connected components: 11
+  Singleton components: 11 (100.00% of components)
+  Pixels in clusters >=2: 0 (0.00% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 1 pixels (0.04 ha)
+  Largest 10 cluster sizes: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+REK-RFL | Zone 13 | ALL
+  Unique disagreement pixels: 290
+  Connected components: 29
+  Singleton components: 19 (65.52% of components)
+  Pixels in clusters >=2: 271 (93.45% of pixels)
+  Pixels in clusters >=5: 269 (92.76% of pixels)
+  Pixels in clusters >=10: 269 (92.76% of pixels)
+  Largest cluster: 100 pixels (4.00 ha)
+  Largest 10 cluster sizes: [100, 45, 25, 22, 21, 20, 13, 12, 11, 2]
+
+REL-RFK | Zone 13 | 2->4
+  Unique disagreement pixels: 2
+  Connected components: 1
+  Singleton components: 0 (0.00% of components)
+  Pixels in clusters >=2: 2 (100.00% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 2 pixels (0.08 ha)
+  Largest 10 cluster sizes: [2]
+
+REL-RFK | Zone 13 | 2->5
+  Unique disagreement pixels: 70
+  Connected components: 2
+  Singleton components: 0 (0.00% of components)
+  Pixels in clusters >=2: 70 (100.00% of pixels)
+  Pixels in clusters >=5: 70 (100.00% of pixels)
+  Pixels in clusters >=10: 70 (100.00% of pixels)
+  Largest cluster: 38 pixels (1.52 ha)
+  Largest 10 cluster sizes: [38, 32]
+
+REL-RFK | Zone 13 | 4->5
+  Unique disagreement pixels: 9
+  Connected components: 9
+  Singleton components: 9 (100.00% of components)
+  Pixels in clusters >=2: 0 (0.00% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 1 pixels (0.04 ha)
+  Largest 10 cluster sizes: [1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+REL-RFK | Zone 13 | 5->2
+  Unique disagreement pixels: 2
+  Connected components: 1
+  Singleton components: 0 (0.00% of components)
+  Pixels in clusters >=2: 2 (100.00% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 2 pixels (0.08 ha)
+  Largest 10 cluster sizes: [2]
+
+REL-RFK | Zone 13 | 5->4
+  Unique disagreement pixels: 15
+  Connected components: 15
+  Singleton components: 15 (100.00% of components)
+  Pixels in clusters >=2: 0 (0.00% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 1 pixels (0.04 ha)
+  Largest 10 cluster sizes: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+REL-RFK | Zone 13 | ALL
+  Unique disagreement pixels: 98
+  Connected components: 27
+  Singleton components: 24 (88.89% of components)
+  Pixels in clusters >=2: 74 (75.51% of pixels)
+  Pixels in clusters >=5: 72 (73.47% of pixels)
+  Pixels in clusters >=10: 72 (73.47% of pixels)
+  Largest cluster: 40 pixels (1.60 ha)
+  Largest 10 cluster sizes: [40, 32, 2, 1, 1, 1, 1, 1, 1, 1]
+
+REL-RFL | Zone 13 | 2->4
+  Unique disagreement pixels: 1
+  Connected components: 1
+  Singleton components: 1 (100.00% of components)
+  Pixels in clusters >=2: 0 (0.00% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 1 pixels (0.04 ha)
+  Largest 10 cluster sizes: [1]
+
+REL-RFL | Zone 13 | 2->5
+  Unique disagreement pixels: 418
+  Connected components: 12
+  Singleton components: 1 (8.33% of components)
+  Pixels in clusters >=2: 417 (99.76% of pixels)
+  Pixels in clusters >=5: 417 (99.76% of pixels)
+  Pixels in clusters >=10: 402 (96.17% of pixels)
+  Largest cluster: 126 pixels (5.04 ha)
+  Largest 10 cluster sizes: [126, 62, 52, 41, 32, 30, 23, 21, 15, 9]
+
+REL-RFL | Zone 13 | 4->5
+  Unique disagreement pixels: 52
+  Connected components: 52
+  Singleton components: 52 (100.00% of components)
+  Pixels in clusters >=2: 0 (0.00% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 1 pixels (0.04 ha)
+  Largest 10 cluster sizes: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+REL-RFL | Zone 13 | 5->2
+  Unique disagreement pixels: 3
+  Connected components: 2
+  Singleton components: 1 (50.00% of components)
+  Pixels in clusters >=2: 2 (66.67% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 2 pixels (0.08 ha)
+  Largest 10 cluster sizes: [2, 1]
+
+REL-RFL | Zone 13 | 5->4
+  Unique disagreement pixels: 49
+  Connected components: 48
+  Singleton components: 47 (97.92% of components)
+  Pixels in clusters >=2: 2 (4.08% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 2 pixels (0.08 ha)
+  Largest 10 cluster sizes: [2, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+REL-RFL | Zone 13 | ALL
+  Unique disagreement pixels: 523
+  Connected components: 113
+  Singleton components: 99 (87.61% of components)
+  Pixels in clusters >=2: 424 (81.07% of pixels)
+  Pixels in clusters >=5: 418 (79.92% of pixels)
+  Pixels in clusters >=10: 403 (77.06% of pixels)
+  Largest cluster: 126 pixels (5.04 ha)
+  Largest 10 cluster sizes: [126, 62, 52, 42, 32, 30, 23, 21, 15, 9]
+
+REL-RFL | Zone 15 | 2->4
+  Unique disagreement pixels: 13
+  Connected components: 8
+  Singleton components: 4 (50.00% of components)
+  Pixels in clusters >=2: 9 (69.23% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 3 pixels (0.12 ha)
+  Largest 10 cluster sizes: [3, 2, 2, 2, 1, 1, 1, 1]
+
+REL-RFL | Zone 15 | 2->5
+  Unique disagreement pixels: 355
+  Connected components: 10
+  Singleton components: 1 (10.00% of components)
+  Pixels in clusters >=2: 354 (99.72% of pixels)
+  Pixels in clusters >=5: 354 (99.72% of pixels)
+  Pixels in clusters >=10: 341 (96.06% of pixels)
+  Largest cluster: 95 pixels (3.80 ha)
+  Largest 10 cluster sizes: [95, 66, 57, 42, 39, 25, 17, 8, 5, 1]
+
+REL-RFL | Zone 15 | 4->5
+  Unique disagreement pixels: 23
+  Connected components: 23
+  Singleton components: 23 (100.00% of components)
+  Pixels in clusters >=2: 0 (0.00% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 1 pixels (0.04 ha)
+  Largest 10 cluster sizes: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+REL-RFL | Zone 15 | 5->4
+  Unique disagreement pixels: 18
+  Connected components: 18
+  Singleton components: 18 (100.00% of components)
+  Pixels in clusters >=2: 0 (0.00% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 1 pixels (0.04 ha)
+  Largest 10 cluster sizes: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+REL-RFL | Zone 15 | ALL
+  Unique disagreement pixels: 409
+  Connected components: 51
+  Singleton components: 42 (82.35% of components)
+  Pixels in clusters >=2: 367 (89.73% of pixels)
+  Pixels in clusters >=5: 367 (89.73% of pixels)
+  Pixels in clusters >=10: 353 (86.31% of pixels)
+  Largest cluster: 95 pixels (3.80 ha)
+  Largest 10 cluster sizes: [95, 69, 61, 42, 39, 28, 19, 8, 6, 1]
+
+RFK-RFL | Zone 13 | 4->2
+  Unique disagreement pixels: 2
+  Connected components: 1
+  Singleton components: 0 (0.00% of components)
+  Pixels in clusters >=2: 2 (100.00% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 2 pixels (0.08 ha)
+  Largest 10 cluster sizes: [2]
+
+RFK-RFL | Zone 13 | 4->5
+  Unique disagreement pixels: 14
+  Connected components: 14
+  Singleton components: 14 (100.00% of components)
+  Pixels in clusters >=2: 0 (0.00% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 1 pixels (0.04 ha)
+  Largest 10 cluster sizes: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+RFK-RFL | Zone 13 | 5->2
+  Unique disagreement pixels: 39
+  Connected components: 1
+  Singleton components: 0 (0.00% of components)
+  Pixels in clusters >=2: 39 (100.00% of pixels)
+  Pixels in clusters >=5: 39 (100.00% of pixels)
+  Pixels in clusters >=10: 39 (100.00% of pixels)
+  Largest cluster: 39 pixels (1.56 ha)
+  Largest 10 cluster sizes: [39]
+
+RFK-RFL | Zone 13 | 5->4
+  Unique disagreement pixels: 6
+  Connected components: 6
+  Singleton components: 6 (100.00% of components)
+  Pixels in clusters >=2: 0 (0.00% of pixels)
+  Pixels in clusters >=5: 0 (0.00% of pixels)
+  Pixels in clusters >=10: 0 (0.00% of pixels)
+  Largest cluster: 1 pixels (0.04 ha)
+  Largest 10 cluster sizes: [1, 1, 1, 1, 1, 1]
+
+RFK-RFL | Zone 13 | ALL
+  Unique disagreement pixels: 61
+  Connected components: 21
+  Singleton components: 20 (95.24% of components)
+  Pixels in clusters >=2: 41 (67.21% of pixels)
+  Pixels in clusters >=5: 41 (67.21% of pixels)
+  Pixels in clusters >=10: 41 (67.21% of pixels)
+  Largest cluster: 41 pixels (1.64 ha)
+  Largest 10 cluster sizes: [41, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+GRID ALIGNMENT CHECK
+----------------------------------------------------------------------------
+Coordinates processed: 2462
+Maximum distance from recovered pixel centre: 0.0074 m
+Median distance from recovered pixel centre: 0.0041 m
+
+Caution: connected clusters describe spatial arrangement, not label truth.
+A cluster crossing a tile seam may be split between overlap-pair groups.
