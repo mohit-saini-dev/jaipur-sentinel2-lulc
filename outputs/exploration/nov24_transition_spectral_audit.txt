@@ -1,0 +1,188 @@
+NOVEMBER 24 — TRANSITION-WISE SPECTRAL AUDIT
+============================================================================
+Values are raw-DN spectral proxies, not calibrated reflectance.
+A/B refer to the two granules in each overlap pair.
+
+REK-REL | Zone 13 | 2->4 | n=4
+  A: red median=2185.5, NIR median=5837.0, NDVI median=0.45584
+  B: red median=2187.2, NIR median=5606.5, NDVI median=0.44119
+  Paired NDVI: signed median=0.01205, absolute median=0.01205, absolute P90=0.01589
+
+REK-REL | Zone 13 | 2->5 | n=491
+  A: red median=2353.5, NIR median=4611.2, NDVI median=0.32124
+  B: red median=2412.5, NIR median=4607.0, NDVI median=0.31171
+  Paired NDVI: signed median=0.00607, absolute median=0.00607, absolute P90=0.01667
+
+REK-REL | Zone 13 | 4->5 | n=124
+  A: red median=1838.1, NIR median=3642.8, NDVI median=0.33394
+  B: red median=1853.1, NIR median=3637.2, NDVI median=0.32873
+  Paired NDVI: signed median=0.00467, absolute median=0.00467, absolute P90=0.00613
+
+REK-REL | Zone 13 | 5->4 | n=131
+  A: red median=1823.8, NIR median=3610.0, NDVI median=0.33569
+  B: red median=1836.2, NIR median=3603.5, NDVI median=0.33132
+  Paired NDVI: signed median=0.00473, absolute median=0.00473, absolute P90=0.00625
+
+REK-RFK | Zone 13 | 2->4 | n=3
+  A: red median=1911.0, NIR median=4518.2, NDVI median=0.40553
+  B: red median=1868.5, NIR median=4417.0, NDVI median=0.40546
+  Paired NDVI: signed median=-0.00031, absolute median=0.00031, absolute P90=0.00171
+
+REK-RFK | Zone 13 | 2->5 | n=307
+  A: red median=2495.0, NIR median=4511.0, NDVI median=0.29627
+  B: red median=2378.5, NIR median=4320.2, NDVI median=0.29785
+  Paired NDVI: signed median=-0.00021, absolute median=0.00559, absolute P90=0.01029
+
+REK-RFK | Zone 13 | 4->5 | n=6
+  A: red median=1840.0, NIR median=3598.9, NDVI median=0.34086
+  B: red median=1833.4, NIR median=3614.1, NDVI median=0.34198
+  Paired NDVI: signed median=-0.00158, absolute median=0.00158, absolute P90=0.00462
+
+REK-RFK | Zone 13 | 5->4 | n=15
+  A: red median=1842.5, NIR median=3767.2, NDVI median=0.33961
+  B: red median=1851.8, NIR median=3780.2, NDVI median=0.34138
+  Paired NDVI: signed median=-0.00214, absolute median=0.00214, absolute P90=0.00448
+
+REK-RFL | Zone 13 | 2->4 | n=1
+  A: red median=2052.8, NIR median=5235.0, NDVI median=0.43666
+  B: red median=2066.0, NIR median=5252.0, NDVI median=0.43537
+  Paired NDVI: signed median=0.00129, absolute median=0.00129, absolute P90=0.00129
+
+REK-RFL | Zone 13 | 2->5 | n=268
+  A: red median=2488.6, NIR median=4395.4, NDVI median=0.29073
+  B: red median=2441.8, NIR median=4387.2, NDVI median=0.28710
+  Paired NDVI: signed median=0.00199, absolute median=0.00362, absolute P90=0.01116
+
+REK-RFL | Zone 13 | 4->5 | n=10
+  A: red median=1925.0, NIR median=3770.0, NDVI median=0.33681
+  B: red median=1937.4, NIR median=3793.0, NDVI median=0.33556
+  Paired NDVI: signed median=0.00101, absolute median=0.00101, absolute P90=0.00463
+
+REK-RFL | Zone 13 | 5->4 | n=11
+  A: red median=1838.2, NIR median=3767.2, NDVI median=0.34495
+  B: red median=1838.0, NIR median=3776.8, NDVI median=0.34381
+  Paired NDVI: signed median=0.00114, absolute median=0.00219, absolute P90=0.00547
+
+REL-RFK | Zone 13 | 2->4 | n=2
+  A: red median=1920.4, NIR median=4419.2, NDVI median=0.39405
+  B: red median=1841.6, NIR median=4297.8, NDVI median=0.39993
+  Paired NDVI: signed median=-0.00588, absolute median=0.00588, absolute P90=0.00615
+
+REL-RFK | Zone 13 | 2->5 | n=70
+  A: red median=2556.5, NIR median=4606.0, NDVI median=0.29886
+  B: red median=2384.2, NIR median=4371.0, NDVI median=0.30384
+  Paired NDVI: signed median=-0.00609, absolute median=0.00609, absolute P90=0.01048
+
+REL-RFK | Zone 13 | 4->5 | n=9
+  A: red median=1924.5, NIR median=3771.5, NDVI median=0.34209
+  B: red median=1887.8, NIR median=3785.8, NDVI median=0.34779
+  Paired NDVI: signed median=-0.00542, absolute median=0.00542, absolute P90=0.00976
+
+REL-RFK | Zone 13 | 5->2 | n=2
+  A: red median=3076.5, NIR median=4506.8, NDVI median=0.18713
+  B: red median=2945.5, NIR median=4326.4, NDVI median=0.18842
+  Paired NDVI: signed median=-0.00129, absolute median=0.00129, absolute P90=0.00133
+
+REL-RFK | Zone 13 | 5->4 | n=15
+  A: red median=1932.2, NIR median=4092.0, NDVI median=0.33805
+  B: red median=1916.5, NIR median=4005.5, NDVI median=0.34480
+  Paired NDVI: signed median=-0.00675, absolute median=0.00675, absolute P90=0.00847
+
+REL-RFL | Zone 13 | 2->4 | n=1
+  A: red median=2444.0, NIR median=6294.0, NDVI median=0.44060
+  B: red median=2386.5, NIR median=6227.8, NDVI median=0.44592
+  Paired NDVI: signed median=-0.00531, absolute median=0.00531, absolute P90=0.00531
+
+REL-RFL | Zone 13 | 2->5 | n=418
+  A: red median=2860.8, NIR median=4844.0, NDVI median=0.23618
+  B: red median=2706.8, NIR median=4605.9, NDVI median=0.23891
+  Paired NDVI: signed median=-0.00186, absolute median=0.00325, absolute P90=0.00646
+
+REL-RFL | Zone 13 | 4->5 | n=52
+  A: red median=1882.9, NIR median=3818.8, NDVI median=0.33759
+  B: red median=1870.2, NIR median=3810.1, NDVI median=0.34157
+  Paired NDVI: signed median=-0.00356, absolute median=0.00363, absolute P90=0.00563
+
+REL-RFL | Zone 13 | 5->2 | n=3
+  A: red median=2687.5, NIR median=5230.0, NDVI median=0.19680
+  B: red median=2568.5, NIR median=5078.5, NDVI median=0.19748
+  Paired NDVI: signed median=-0.00068, absolute median=0.00068, absolute P90=0.00373
+
+REL-RFL | Zone 13 | 5->4 | n=49
+  A: red median=1908.0, NIR median=3844.5, NDVI median=0.33380
+  B: red median=1899.0, NIR median=3834.0, NDVI median=0.33734
+  Paired NDVI: signed median=-0.00387, absolute median=0.00387, absolute P90=0.00493
+
+REL-RFL | Zone 15 | 2->4 | n=13
+  A: red median=2291.5, NIR median=5954.0, NDVI median=0.44955
+  B: red median=2104.5, NIR median=5371.2, NDVI median=0.44713
+  Paired NDVI: signed median=0.00747, absolute median=0.00747, absolute P90=0.01514
+
+REL-RFL | Zone 15 | 2->5 | n=355
+  A: red median=2493.0, NIR median=5113.0, NDVI median=0.33378
+  B: red median=2243.0, NIR median=4571.5, NDVI median=0.33365
+  Paired NDVI: signed median=0.00274, absolute median=0.00485, absolute P90=0.01715
+
+REL-RFL | Zone 15 | 4->5 | n=23
+  A: red median=1738.8, NIR median=3530.0, NDVI median=0.33648
+  B: red median=1729.5, NIR median=3555.5, NDVI median=0.33838
+  Paired NDVI: signed median=-0.00362, absolute median=0.00362, absolute P90=0.00532
+
+REL-RFL | Zone 15 | 5->4 | n=18
+  A: red median=1823.0, NIR median=3618.5, NDVI median=0.33201
+  B: red median=1811.2, NIR median=3632.2, NDVI median=0.33603
+  Paired NDVI: signed median=-0.00387, absolute median=0.00387, absolute P90=0.00531
+
+RFK-RFL | Zone 13 | 4->2 | n=2
+  A: red median=1841.6, NIR median=4297.8, NDVI median=0.39993
+  B: red median=1873.4, NIR median=4334.8, NDVI median=0.39637
+  Paired NDVI: signed median=0.00356, absolute median=0.00356, absolute P90=0.00402
+
+RFK-RFL | Zone 13 | 4->5 | n=14
+  A: red median=1924.6, NIR median=3875.4, NDVI median=0.33643
+  B: red median=1960.6, NIR median=3870.4, NDVI median=0.33296
+  Paired NDVI: signed median=0.00343, absolute median=0.00343, absolute P90=0.00414
+
+RFK-RFL | Zone 13 | 5->2 | n=39
+  A: red median=2462.0, NIR median=4880.8, NDVI median=0.35775
+  B: red median=2555.5, NIR median=5028.0, NDVI median=0.35429
+  Paired NDVI: signed median=0.00292, absolute median=0.00292, absolute P90=0.00439
+
+RFK-RFL | Zone 13 | 5->4 | n=6
+  A: red median=1778.1, NIR median=3614.1, NDVI median=0.34462
+  B: red median=1796.5, NIR median=3590.0, NDVI median=0.34122
+  Paired NDVI: signed median=0.00333, absolute median=0.00333, absolute P90=0.00545
+
+
+CLASS-CONDITIONED SPECTRAL VALUES
+============================================================================
+Each side is grouped by the SCL class assigned by that same granule.
+These are disagreement locations only, not representative class samples.
+
+REK-REL | Zone 13 | SCL 2 | n=495 | red median=2353.5 | NIR median=4625.5 | NDVI median=0.32190
+REK-REL | Zone 13 | SCL 4 | n=259 | red median=1839.0 | NIR median=3639.5 | NDVI median=0.33235
+REK-REL | Zone 13 | SCL 5 | n=746 | red median=2145.5 | NIR median=4191.2 | NDVI median=0.32265
+REK-RFK | Zone 13 | SCL 2 | n=310 | red median=2491.9 | NIR median=4514.6 | NDVI median=0.29672
+REK-RFK | Zone 13 | SCL 4 | n=24 | red median=1860.1 | NIR median=3787.4 | NDVI median=0.34759
+REK-RFK | Zone 13 | SCL 5 | n=328 | red median=2333.2 | NIR median=4302.6 | NDVI median=0.30328
+REK-RFL | Zone 13 | SCL 2 | n=269 | red median=2486.8 | NIR median=4398.0 | NDVI median=0.29076
+REK-RFL | Zone 13 | SCL 4 | n=22 | red median=1857.6 | NIR median=3785.6 | NDVI median=0.34471
+REK-RFL | Zone 13 | SCL 5 | n=289 | red median=2407.5 | NIR median=4325.0 | NDVI median=0.29261
+REL-RFK | Zone 13 | SCL 2 | n=74 | red median=2539.5 | NIR median=4592.5 | NDVI median=0.29886
+REL-RFK | Zone 13 | SCL 4 | n=26 | red median=1914.0 | NIR median=3902.8 | NDVI median=0.34372
+REL-RFK | Zone 13 | SCL 5 | n=96 | red median=2259.2 | NIR median=4267.9 | NDVI median=0.32263
+REL-RFL | Zone 13 | SCL 2 | n=422 | red median=2853.2 | NIR median=4845.5 | NDVI median=0.23618
+REL-RFL | Zone 13 | SCL 4 | n=102 | red median=1897.1 | NIR median=3836.0 | NDVI median=0.33762
+REL-RFL | Zone 13 | SCL 5 | n=522 | red median=2590.5 | NIR median=4413.5 | NDVI median=0.26300
+REL-RFL | Zone 15 | SCL 2 | n=368 | red median=2486.5 | NIR median=5144.0 | NDVI median=0.33749
+REL-RFL | Zone 15 | SCL 4 | n=54 | red median=1804.5 | NIR median=3726.0 | NDVI median=0.35102
+REL-RFL | Zone 15 | SCL 5 | n=396 | red median=2165.2 | NIR median=4390.4 | NDVI median=0.33406
+RFK-RFL | Zone 13 | SCL 2 | n=41 | red median=2545.5 | NIR median=5002.2 | NDVI median=0.35659
+RFK-RFL | Zone 13 | SCL 4 | n=22 | red median=1875.4 | NIR median=3847.8 | NDVI median=0.34327
+RFK-RFL | Zone 13 | SCL 5 | n=59 | red median=2150.5 | NIR median=4454.2 | NDVI median=0.34960
+
+INTERPRETATION CAUTIONS
+- SCL 2 is dark-area pixels; SCL 4 is vegetation; SCL 5 is not-vegetated.
+- A/B measurements are paired observations of the same locations.
+- Similar NDVI does not establish which SCL label is correct.
+- Raw-DN NDVI is comparative only until BOA offsets are checked.
