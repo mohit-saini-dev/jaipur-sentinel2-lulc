@@ -3,3 +3,12 @@ __pycache__/
 *.tif
 .ipynb_checkpoints/
 .vscode/
+
+# Local Python environment
+.venv/
+
+# Local repair backup
+data/training_v1_before_WAT_W001_repair.gpkg
+
+# Raster metadata sidecars
+*.tif.aux.xml
