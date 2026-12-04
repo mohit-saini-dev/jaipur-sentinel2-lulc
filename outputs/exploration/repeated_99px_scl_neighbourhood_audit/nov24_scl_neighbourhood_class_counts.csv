@@ -1,0 +1,31 @@
+date,granule,region,scl_class,scl_label,class_count,total_cells_in_region,valid_cells_in_region,percent_of_all_region_cells,percent_of_valid_region_cells
+2024-11-24,REK,target_99_cells,2,Dark area pixels,99,99,99,100.000,100.000
+2024-11-24,REK,neighbourhood_3x3_union,0,NoData,21,162,141,12.963,
+2024-11-24,REK,neighbourhood_3x3_union,2,Dark area pixels,99,162,141,61.111,70.213
+2024-11-24,REK,neighbourhood_3x3_union,4,Vegetation,1,162,141,0.617,0.709
+2024-11-24,REK,neighbourhood_3x3_union,5,Not vegetated,41,162,141,25.309,29.078
+2024-11-24,REK,neighbourhood_5x5_union,0,NoData,49,231,182,21.212,
+2024-11-24,REK,neighbourhood_5x5_union,2,Dark area pixels,99,231,182,42.857,54.396
+2024-11-24,REK,neighbourhood_5x5_union,4,Vegetation,1,231,182,0.433,0.549
+2024-11-24,REK,neighbourhood_5x5_union,5,Not vegetated,82,231,182,35.498,45.055
+2024-11-24,REK,surrounding_5x5_excluding_target,0,NoData,49,132,83,37.121,
+2024-11-24,REK,surrounding_5x5_excluding_target,4,Vegetation,1,132,83,0.758,1.205
+2024-11-24,REK,surrounding_5x5_excluding_target,5,Not vegetated,82,132,83,62.121,98.795
+2024-11-24,REL,target_99_cells,5,Not vegetated,99,99,99,100.000,100.000
+2024-11-24,REL,neighbourhood_3x3_union,5,Not vegetated,162,162,162,100.000,100.000
+2024-11-24,REL,neighbourhood_5x5_union,5,Not vegetated,231,231,231,100.000,100.000
+2024-11-24,REL,surrounding_5x5_excluding_target,5,Not vegetated,132,132,132,100.000,100.000
+2024-11-24,RFK,target_99_cells,5,Not vegetated,99,99,99,100.000,100.000
+2024-11-24,RFK,neighbourhood_3x3_union,0,NoData,21,162,141,12.963,
+2024-11-24,RFK,neighbourhood_3x3_union,4,Vegetation,1,162,141,0.617,0.709
+2024-11-24,RFK,neighbourhood_3x3_union,5,Not vegetated,140,162,141,86.420,99.291
+2024-11-24,RFK,neighbourhood_5x5_union,0,NoData,49,231,182,21.212,
+2024-11-24,RFK,neighbourhood_5x5_union,4,Vegetation,1,231,182,0.433,0.549
+2024-11-24,RFK,neighbourhood_5x5_union,5,Not vegetated,181,231,182,78.355,99.451
+2024-11-24,RFK,surrounding_5x5_excluding_target,0,NoData,49,132,83,37.121,
+2024-11-24,RFK,surrounding_5x5_excluding_target,4,Vegetation,1,132,83,0.758,1.205
+2024-11-24,RFK,surrounding_5x5_excluding_target,5,Not vegetated,82,132,83,62.121,98.795
+2024-11-24,RFL,target_99_cells,5,Not vegetated,99,99,99,100.000,100.000
+2024-11-24,RFL,neighbourhood_3x3_union,5,Not vegetated,162,162,162,100.000,100.000
+2024-11-24,RFL,neighbourhood_5x5_union,5,Not vegetated,231,231,231,100.000,100.000
+2024-11-24,RFL,surrounding_5x5_excluding_target,5,Not vegetated,132,132,132,100.000,100.000
