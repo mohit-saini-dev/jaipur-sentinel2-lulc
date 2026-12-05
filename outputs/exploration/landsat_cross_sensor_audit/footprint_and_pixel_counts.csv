@@ -1,0 +1,7 @@
+region,common_valid_pixels,qa_valid_pixels,unique_geojson_records,cluster_records,geometry_area_ha,target_mask_pixels,ring_mask_pixels,ring_buffer_metres,mask_rule
+target_99px,39.0,39.0,,,,,,,
+target_99px_ring90m,124.0,124.0,,,,,,,
+target_99px,,,3.0,"[{""cluster_id"": 1, ""overlap_pair"": ""REK-REL""}, {""cluster_id"": 32, ""overlap_pair"": ""REK-RFK""}, {""cluster_id"": 43, ""overlap_pair"": ""REK-RFL""}]",3.959999999986845,39.0,124.0,90.0,pixel centre; all_touched=False
+target_126px,61.0,61.0,,,,,,,
+target_126px_ring90m,173.0,173.0,,,,,,,
+target_126px,,,1.0,"[{""cluster_id"": 56, ""overlap_pair"": ""REL-RFL""}]",5.0400000000078,61.0,173.0,90.0,pixel centre; all_touched=False

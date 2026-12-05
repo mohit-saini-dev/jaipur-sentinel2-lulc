@@ -1,0 +1,29 @@
+{
+  "scene": "LC08_L2SP_147041_20241126_20241202_02_T1",
+  "acquisition_date": "2024-11-26",
+  "crs": "EPSG:32643",
+  "bands": [
+    "SR_B2",
+    "SR_B3",
+    "SR_B4",
+    "SR_B5",
+    "SR_B6",
+    "SR_B7"
+  ],
+  "reflectance_scale": 2.75e-05,
+  "reflectance_offset": -0.2,
+  "valid_dn_range": [
+    7273,
+    43636
+  ],
+  "ring_buffer_metres": 90,
+  "mask_rule": "pixel centre; all_touched=False",
+  "target_deduplication": "identical projected geometry WKB",
+  "limitations": [
+    "Landsat 30 m pixels are much coarser than Sentinel-2 10 m pixels.",
+    "A 90 m ring is a local comparison, not a matched land-cover sample.",
+    "High or interpolated aerosol QA can affect surface reflectance.",
+    "QA flags do not establish whether a dark target is terrain shadow.",
+    "NDVI and band statistics are descriptive, not ground truth."
+  ]
+}

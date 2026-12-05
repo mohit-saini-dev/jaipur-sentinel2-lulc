@@ -12,3 +12,6 @@ data/training_v1_before_WAT_W001_repair.gpkg
 
 # Raster metadata sidecars
 *.tif.aux.xml
+
+# Local Landsat source data and extracted rasters
+/data/landsat/
