@@ -1,0 +1,7 @@
+cluster_id,overlap_pair,zone,pixel_count_sentinel2,area_ha,layer,status,target_n,target_mean,target_median,target_min,target_max,ring_n,ring_mean,ring_median,ring_min,ring_max,ring_distance_m,pixel_inclusion
+1,REK-REL,Zone 13,99,3.96,slope_degrees,assessed,44,29.152,30.59,8.168,36.052,131,21.723,23.019,3.338,34.46,90,pixel_center
+1,REK-REL,Zone 13,99,3.96,aspect_degrees,assessed,44,347.536,330.69,0.39,358.262,131,329.562,266.898,1.353,359.554,90,pixel_center
+1,REK-REL,Zone 13,99,3.96,hillshade_161_40,assessed,44,56.5,49.0,20.0,162.0,131,141.931,133.0,29.0,245.0,90,pixel_center
+56,REL-RFL,Zone 13,126,5.04,slope_degrees,outside_dem_extent,0,,,,,0,,,,,90,pixel_center
+56,REL-RFL,Zone 13,126,5.04,aspect_degrees,outside_dem_extent,0,,,,,0,,,,,90,pixel_center
+56,REL-RFL,Zone 13,126,5.04,hillshade_161_40,outside_dem_extent,0,,,,,0,,,,,90,pixel_center
