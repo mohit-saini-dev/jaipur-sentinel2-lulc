@@ -1,6 +1,7 @@
 ﻿venv/
 __pycache__/
 *.tif
+!/outputs/jaipur_lulc_2026.tif
 .ipynb_checkpoints/
 .vscode/
 
