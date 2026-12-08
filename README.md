@@ -8,6 +8,20 @@ multispectral imagery.
 The current classification output is a working product, not a
 ground-truth-validated final map. No classification accuracy claim is made.
 
+## Visual Outputs
+
+### LULC Classification Preview
+
+![Jaipur LULC Classification Preview](outputs/jaipur_lulc_preview.png)
+
+*Current working classification visualisation. Exploratory output, not a ground-truth-validated final map.*
+
+### NDVI Preview
+
+![Jaipur NDVI Preview](outputs/ndvi_preview.png)
+
+*Spatial visualisation of the Normalised Difference Vegetation Index (NDVI).*
+
 ## Study Area and Data
 
 - **Area:** Jaipur, Rajasthan, India
