@@ -1,53 +1,59 @@
-# Automated Land Use / Land Cover (LULC) Classification — Jaipur, India
+# Jaipur Sentinel-2 Land Use / Land Cover (LULC)
 
-An end-to-end, reproducible geospatial machine learning pipeline for Land Use and Land Cover (LULC) mapping across Jaipur, Rajasthan, using multispectral **Sentinel-2** satellite imagery.
+An ongoing geospatial remote-sensing project investigating land-use and
+land-cover mapping across Jaipur, Rajasthan, India, using Sentinel-2
+multispectral imagery.
 
-![LULC Classification Preview](outputs/jaipur_lulc_preview.png)
+**Project status:** Exploratory analysis and validation in progress.
+The current classification output is a working product, not a
+ground-truth-validated final map. No classification accuracy claim is made.
 
----
+## Study Area and Data
 
-## 📌 Project Overview
-* **Area of Interest (AOI):** Jaipur, Rajasthan, India (UTM Zone 43N)
-* **Data Source:** Sentinel-2 Level-2A Cloud-Optimized GeoTIFFs (COGs) via Element84 STAC
-* **Spatial Resolution:** 10 m Ground Sample Distance (GSD)
-* **Model:** Balanced Random Forest Classifier (`scikit-learn`)
-* **Classes:** Water (1), Vegetation (2), Built-up (3), Barren / Open Ground (4)
+- **Area:** Jaipur, Rajasthan, India
+- **Working CRS:** EPSG:32643 (WGS 84 / UTM zone 43N)
+- **Satellite data:** Sentinel-2 Level-2A
+- **Data access:** Microsoft Planetary Computer STAC catalogue
+- **Spectral inputs explored:** Blue, Green, Red and Near-Infrared bands,
+  with derived spectral indices where applicable.
 
----
+The repository includes administrative and planning-zone boundaries,
+training geometries, and a GeoPackage used during training-data evaluation.
 
-## 🔬 Feature Engineering Pipeline
-To resolve spectral confusion between dry soil and urban surfaces in arid environments, raw bands were expanded into a 6-dimensional feature space per pixel:
-1. **NIR (Band 8)**
-2. **Red (Band 4)**
-3. **Green (Band 3)**
-4. **NDVI (Normalized Difference Vegetation Index):** $\frac{\text{NIR} - \text{Red}}{\text{NIR} + \text{Red}}$
-5. **NDWI (Normalized Difference Water Index):** $\frac{\text{Green} - \text{NIR}}{\text{Green} + \text{NIR}}$
-6. **Soil/Built Ratio:** $\frac{\text{Red} - \text{Green}}{\text{Red} + \text{Green}}$
+## Project Components
 
----
+### Image processing
 
-## 📊 Quantified Area Statistics
+- `01_stream_jaipur.py` — searches Sentinel-2 imagery and streams
+  selected bands for the Jaipur study area.
+- `02_stream_fcc.py` — creates a georeferenced false-colour composite.
+- `03_train_classifier.py` — experimental Random Forest workflow using
+  training polygons and spectral features.
+- `notebooks/01_jaipur_lulc_pipeline.ipynb` — notebook-based processing
+  and classification workflow.
 
-| Class ID | Land Cover Class | Spatial Area ($\text{km}^2$) | Coverage (%) |
-| :---: | :--- | :---: | :---: |
-| **1** | **Water** (Jal Mahal / Man Sagar) | 2.13 | 0.5% |
-| **2** | **Vegetation** (Aravalli Range / Urban Greenery) | 237.16 | 53.9% |
-| **3** | **Built-up** (Walled City & Urban Footprint) | 71.19 | 16.2% |
-| **4** | **Barren** (Semi-arid open soils) | 129.52 | 29.4% |
+### GIS and outputs
 
----
+- `jaipur_lulc.qgz` — QGIS project with relative local data dependencies.
+- `outputs/jaipur_lulc_2026.tif` — current working LULC raster.
+- `outputs/jaipur_lulc_preview.png` — classification preview.
+- `outputs/ndvi_preview.png` — NDVI visualisation.
 
-## 🚀 Repository Structure
-```text
-├── data/
-│   └── jaipur_training.geojson       # Verified pure ground-truth geometries
-├── notebooks/
-│   └── 01_jaipur_lulc_pipeline.ipynb # Fully executed end-to-end Jupyter Notebook
-├── outputs/
-│   ├── jaipur_lulc_preview.png       # Thematic classification visual preview
-│   └── ndvi_preview.png              # Spatial NDVI index distribution
-├── 01_stream_jaipur.py               # Cloud STAC querying and band ingestion
-├── 02_stream_fcc.py                  # False Color Composite (FCC) creation
-├── 03_train_classifier.py            # Supervised model training and scene inference
-├── requirements.txt
-└── README.md
+The raster filename identifies the working output; it should not be
+interpreted as evidence that the source imagery was acquired in 2026.
+
+## Validation
+
+The project includes ongoing Sentinel-2 granule, SCL neighbourhood, spectral, terrain illumination, Landsat cross-sensor, administrative boundary, and QGIS dependency investigations. These audits investigate uncertainty; they do not establish independent ground truth or classification accuracy.
+
+See `outputs/exploration/repeated_99px_scl_neighbourhood_audit/README.md` for the 24 November 2024 four-granule investigation.
+
+## Reproducibility Notes
+
+- The QGIS project uses relative paths for its local data dependencies.
+- The administrative boundary archive remains excluded pending provenance verification.
+- Candidate training labels remain subject to further validation.
+
+## Current Direction
+
+The immediate focus is improving training-data reliability and documenting spectral and spatial uncertainties before making stronger classification claims.
