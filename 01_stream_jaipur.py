@@ -30,15 +30,25 @@ search = catalog.search(
     bbox=jaipur_lonlat,
     datetime="2024-04-01/2024-05-30",
     query={"eo:cloud_cover": {"lt": 5}},
-    limit=1,
 )
 
 items = list(search.items())
 if not items:
-    raise ValueError("No matching scene found within search criteria.")
+    raise ValueError("No matching Sentinel-2 scene found within search criteria.")
 
-scene = items[0]
-print(f"Streaming Scene ID: {scene.id} (Date: {scene.datetime.date()})")
+scene = min(
+    items,
+    key=lambda item: (
+        item.properties.get("eo:cloud_cover", float("inf")),
+        item.datetime,
+        item.id,
+    ),
+)
+print(
+    f"Selected scene: {scene.id} "
+    f"(Date: {scene.datetime.date()}, "
+    f"Cloud cover: {scene.properties.get('eo:cloud_cover')}%)"
+)
 
 # 4. Stream and crop Red (B04) and NIR (B08) directly into memory
 bands = ["B04", "B08"]
