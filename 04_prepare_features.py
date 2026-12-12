@@ -73,6 +73,16 @@ def check_window(src, resolution):
     return window, expected_transform
 
 
+def convert_dn_to_reflectance(raw):
+    """Convert Sentinel-2 DN to float32 reflectance; preserve DN 0 as NaN."""
+    result = np.full(raw.shape, np.nan, dtype=np.float32)
+    valid = raw != 0
+    result[valid] = (
+        raw[valid].astype(np.float32) - 1000.0
+    ) / 10000.0
+    return result
+
+
 def read_reflectance(scene, band):
     """Read a 10 m band and convert DN to reflectance, preserving NoData."""
     with rasterio.open(scene.assets[band].href) as src:
@@ -83,11 +93,7 @@ def read_reflectance(scene, band):
 
         raw = src.read(1, window=window)
 
-    result = np.full(raw.shape, np.nan, dtype=np.float32)
-    valid = raw != 0
-    result[valid] = (raw[valid].astype(np.float32) - 1000.0) / 10000.0
-
-    return result
+    return convert_dn_to_reflectance(raw)
 
 
 def read_resampled_continuous(scene, band):
@@ -100,9 +106,7 @@ def read_resampled_continuous(scene, band):
 
         raw = src.read(1, window=window)
 
-    source = np.full(raw.shape, np.nan, dtype=np.float32)
-    valid = raw != 0
-    source[valid] = (raw[valid].astype(np.float32) - 1000.0) / 10000.0
+    source = convert_dn_to_reflectance(raw)
 
     destination = np.full(
         (TARGET_HEIGHT, TARGET_WIDTH), np.nan, dtype=np.float32
