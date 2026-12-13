@@ -83,13 +83,20 @@ def convert_dn_to_reflectance(raw):
     return result
 
 
+def check_source_metadata(src, expected_dtype, asset_name):
+    """Validate the source raster data type and NoData value."""
+    if src.dtypes[0] != expected_dtype or src.nodata != 0:
+        raise ValueError(
+            f"Unexpected data type or NoData for {asset_name}."
+        )
+
+
 def read_reflectance(scene, band):
     """Read a 10 m band and convert DN to reflectance, preserving NoData."""
     with rasterio.open(scene.assets[band].href) as src:
         window, _ = check_window(src, 10)
 
-        if src.dtypes[0] != "uint16" or src.nodata != 0:
-            raise ValueError(f"Unexpected data type or NoData for {band}.")
+        check_source_metadata(src, "uint16", band)
 
         raw = src.read(1, window=window)
 
@@ -101,8 +108,7 @@ def read_resampled_continuous(scene, band):
     with rasterio.open(scene.assets[band].href) as src:
         window, source_transform = check_window(src, 20)
 
-        if src.dtypes[0] != "uint16" or src.nodata != 0:
-            raise ValueError(f"Unexpected data type or NoData for {band}.")
+        check_source_metadata(src, "uint16", band)
 
         raw = src.read(1, window=window)
 
@@ -133,8 +139,7 @@ def read_scl(scene):
     with rasterio.open(scene.assets["SCL"].href) as src:
         window, source_transform = check_window(src, 20)
 
-        if src.dtypes[0] != "uint8" or src.nodata != 0:
-            raise ValueError("Unexpected SCL data type or NoData.")
+        check_source_metadata(src, "uint8", "SCL")
 
         source = src.read(1, window=window)
 
