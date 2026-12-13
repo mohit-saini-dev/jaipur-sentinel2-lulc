@@ -45,7 +45,7 @@ def check_window(src, resolution):
         0.0, -resolution, STUDY_BOUNDS[3],
     )
 
-    if src.crs.to_string() != TARGET_CRS:
+    if src.crs is None or src.crs.to_string() != TARGET_CRS:
         raise ValueError(f"Unexpected CRS: {src.crs}")
 
     if not (

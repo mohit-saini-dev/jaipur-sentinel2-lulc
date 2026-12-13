@@ -41,6 +41,12 @@ class TestGridValidation(unittest.TestCase):
                 self.assertEqual(int(window.height), 2200)
                 self.assertEqual(transform, MODULE.TARGET_TRANSFORM)
 
+    def test_missing_crs_is_rejected(self):
+        with MemoryFile() as memory_file:
+            with self.open_source(memory_file, crs=None) as src:
+                with self.assertRaisesRegex(ValueError, "Unexpected CRS"):
+                    MODULE.check_window(src, 10)
+
     def test_valid_20m_grid(self):
         transform = Affine(
             20.0, 0.0, 560000.0,
