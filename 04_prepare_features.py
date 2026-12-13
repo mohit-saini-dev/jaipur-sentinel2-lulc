@@ -40,6 +40,9 @@ REVIEW_SCL = [2, 7]
 
 def check_window(src, resolution):
     """Return a study-area window after checking exact grid alignment."""
+    if resolution not in (10, 20):
+        raise ValueError(f"Unsupported source resolution: {resolution} m.")
+
     expected_transform = Affine(
         resolution, 0.0, STUDY_BOUNDS[0],
         0.0, -resolution, STUDY_BOUNDS[3],

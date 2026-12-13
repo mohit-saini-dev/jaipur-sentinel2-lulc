@@ -32,6 +32,12 @@ class TestGridValidation(unittest.TestCase):
             nodata=0,
         )
 
+    def test_unsupported_resolution_is_rejected(self):
+        with MemoryFile() as memory_file:
+            with self.open_source(memory_file) as src:
+                with self.assertRaisesRegex(ValueError, "Unsupported source resolution"):
+                    MODULE.check_window(src, 30)
+
     def test_valid_10m_grid(self):
         with MemoryFile() as memory_file:
             with self.open_source(memory_file) as src:
