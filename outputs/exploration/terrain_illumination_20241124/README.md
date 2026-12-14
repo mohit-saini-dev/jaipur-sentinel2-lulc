@@ -18,6 +18,18 @@ Investigate whether terrain orientation and illumination could contribute to the
 - Surrounding comparison: 90 m exterior buffer ring, excluding the target footprint.
 - Raster inclusion: pixel-centre inclusion (`all_touched=False`).
 
+## Spatial coverage
+
+This DEM is a small exploratory crop for the November 2024
+SCL-disagreement investigation. It is not a terrain model covering
+the full 10 m Jaipur Sentinel-2 study grid.
+
+The processed DEM covers approximately 2.04 km × 2.04 km
+in EPSG:32643. Cluster 1 intersects this crop and was assessed;
+cluster 56 falls outside its extent and remains unassessed.
+
+Do not use this crop as a full-study-area terrain input.
+
 ## Results
 
 ### Cluster 1 — 99 Sentinel-2 pixels
