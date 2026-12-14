@@ -263,6 +263,19 @@ def write_scl(scl):
 
 
 def write_qa(source_valid, analysis_valid, review_flag):
+    expected_shape = (TARGET_HEIGHT, TARGET_WIDTH)
+
+    for name, array in (
+        ("source_valid", source_valid),
+        ("analysis_valid", analysis_valid),
+        ("review_flag", review_flag),
+    ):
+        if np.shape(array) != expected_shape:
+            raise ValueError(
+                f"{name} has shape {np.shape(array)}; "
+                f"expected {expected_shape}"
+            )
+
     profile = {
         "driver": "GTiff",
         "width": TARGET_WIDTH,
