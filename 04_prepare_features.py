@@ -229,6 +229,19 @@ def write_features(features):
 
 
 def write_scl(scl):
+    scl = np.asarray(scl)
+
+    if scl.shape != (TARGET_HEIGHT, TARGET_WIDTH):
+        raise ValueError(
+            f"SCL array has shape {scl.shape}; "
+            f"expected {(TARGET_HEIGHT, TARGET_WIDTH)}"
+        )
+
+    if scl.dtype != np.uint8:
+        raise ValueError(
+            f"SCL array must have dtype uint8; received {scl.dtype}"
+        )
+
     profile = {
         "driver": "GTiff",
         "width": TARGET_WIDTH,
