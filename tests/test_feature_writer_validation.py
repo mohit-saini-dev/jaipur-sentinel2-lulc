@@ -1,0 +1,52 @@
+import unittest
+from unittest.mock import patch
+
+import numpy as np
+
+from importlib.util import module_from_spec, spec_from_file_location
+from pathlib import Path
+
+MODULE_PATH = Path(__file__).resolve().parents[1] / "04_prepare_features.py"
+SPEC = spec_from_file_location("prepare_features", MODULE_PATH)
+MODULE = module_from_spec(SPEC)
+SPEC.loader.exec_module(MODULE)
+
+
+class TestFeatureWriterValidation(unittest.TestCase):
+
+    def test_wrong_feature_count_is_rejected_before_writing(self):
+        features = [
+            np.zeros(
+                (MODULE.TARGET_HEIGHT, MODULE.TARGET_WIDTH),
+                dtype=np.float32,
+            )
+        ]
+
+        with patch.object(MODULE.rasterio, "open") as raster_open:
+            with self.assertRaisesRegex(ValueError, "Expected 8 feature arrays"):
+                MODULE.write_features(features)
+
+        raster_open.assert_not_called()
+
+    def test_wrong_feature_shape_is_rejected_before_writing(self):
+        features = [
+            np.zeros(
+                (MODULE.TARGET_HEIGHT, MODULE.TARGET_WIDTH),
+                dtype=np.float32,
+            )
+            for _ in MODULE.FEATURE_NAMES
+        ]
+        features[0] = np.zeros(
+            (MODULE.TARGET_HEIGHT - 1, MODULE.TARGET_WIDTH),
+            dtype=np.float32,
+        )
+
+        with patch.object(MODULE.rasterio, "open") as raster_open:
+            with self.assertRaisesRegex(ValueError, "has shape"):
+                MODULE.write_features(features)
+
+        raster_open.assert_not_called()
+
+
+if __name__ == "__main__":
+    unittest.main()

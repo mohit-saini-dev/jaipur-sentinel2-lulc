@@ -189,6 +189,21 @@ def safe_normalized_difference(first, second):
 
 
 def write_features(features):
+    if len(features) != len(FEATURE_NAMES):
+        raise ValueError(
+            f"Expected {len(FEATURE_NAMES)} feature arrays, "
+            f"received {len(features)}"
+        )
+
+    features = [np.asarray(array) for array in features]
+
+    for name, array in zip(FEATURE_NAMES, features):
+        if array.shape != (TARGET_HEIGHT, TARGET_WIDTH):
+            raise ValueError(
+                f"Feature {name} has shape {array.shape}; "
+                f"expected {(TARGET_HEIGHT, TARGET_WIDTH)}"
+            )
+
     profile = {
         "driver": "GTiff",
         "width": TARGET_WIDTH,
