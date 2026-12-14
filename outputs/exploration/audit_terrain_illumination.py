@@ -7,6 +7,7 @@ import rasterio
 from pyproj import Transformer
 from rasterio.features import geometry_mask
 from shapely.geometry import mapping, shape
+from terrain_audit_status import get_assessment_status
 from shapely.ops import transform as transform_geometry
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -78,7 +79,9 @@ for cluster_id in sorted(SELECTED_IDS):
                 )
                 target = data.data[target_mask & valid]
                 surrounding = data.data[ring_mask & valid]
-                status = "assessed" if target.size else "no_valid_target_pixels"
+                status = get_assessment_status(
+                    target.size, surrounding.size
+                )
 
             def summarize(values):
                 if not values.size:
