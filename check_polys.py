@@ -3,6 +3,7 @@ import geopandas as gpd
 import numpy as np
 import rasterio
 from rasterio.mask import mask
+from polygon_utils import prepare_polygon_geometry
 
 # --------------------------------------------------
 # CONFIGURATION
@@ -67,12 +68,11 @@ with rasterio.open(RASTER_PATH) as src:
 
         print(f"\nProcessing: {poly_id}")
 
-        if geom is None or geom.is_empty:
-            print("  SKIPPED: Empty geometry")
-            continue
+        geom = prepare_polygon_geometry(geom)
 
-        if not geom.is_valid:
-            geom = geom.buffer(0)
+        if geom is None:
+            print("  SKIPPED: Empty, invalid, or non-polygon geometry")
+            continue
 
         if BUFFER_METRES > 0:
             inner_geom = geom.buffer(-BUFFER_METRES)
