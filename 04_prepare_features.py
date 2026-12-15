@@ -276,6 +276,12 @@ def write_qa(source_valid, analysis_valid, review_flag):
                 f"expected {expected_shape}"
             )
 
+        if np.asarray(array).dtype != np.bool_:
+            raise ValueError(
+                f"{name} must have Boolean dtype; "
+                f"received {np.asarray(array).dtype}"
+            )
+
     profile = {
         "driver": "GTiff",
         "width": TARGET_WIDTH,
