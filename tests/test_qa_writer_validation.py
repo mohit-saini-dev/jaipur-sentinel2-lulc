@@ -49,6 +49,26 @@ class TestQAWriterValidation(unittest.TestCase):
         raster_open.assert_not_called()
 
 
+    def test_analysis_valid_outside_source_valid_is_rejected(self):
+        source_valid, analysis_valid, review_flag = self.make_masks()
+        analysis_valid[0, 0] = True
+
+        with patch.object(MODULE.rasterio, "open") as raster_open:
+            with self.assertRaisesRegex(ValueError, "analysis_valid"):
+                MODULE.write_qa(source_valid, analysis_valid, review_flag)
+
+        raster_open.assert_not_called()
+
+    def test_review_flag_outside_source_valid_is_rejected(self):
+        source_valid, analysis_valid, review_flag = self.make_masks()
+        review_flag[0, 0] = True
+
+        with patch.object(MODULE.rasterio, "open") as raster_open:
+            with self.assertRaisesRegex(ValueError, "review_flag"):
+                MODULE.write_qa(source_valid, analysis_valid, review_flag)
+
+        raster_open.assert_not_called()
+
     def test_non_boolean_analysis_mask_is_rejected(self):
         source_valid, analysis_valid, review_flag = self.make_masks()
         analysis_valid = analysis_valid.astype(np.uint8)

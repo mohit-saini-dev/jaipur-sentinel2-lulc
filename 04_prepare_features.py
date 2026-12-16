@@ -308,6 +308,12 @@ def write_qa(source_valid, analysis_valid, review_flag):
                 f"received {np.asarray(array).dtype}"
             )
 
+    if np.any(analysis_valid & ~source_valid):
+        raise ValueError("analysis_valid cannot include source-invalid pixels")
+
+    if np.any(review_flag & ~source_valid):
+        raise ValueError("review_flag cannot include source-invalid pixels")
+
     profile = {
         "driver": "GTiff",
         "width": TARGET_WIDTH,
