@@ -92,8 +92,12 @@ def convert_dn_to_reflectance(raw):
 
 
 def check_source_metadata(src, expected_dtype, asset_name):
-    """Validate the source raster data type and NoData value."""
-    if src.dtypes[0] != expected_dtype or src.nodata != 0:
+    """Validate the source raster band count, data type, and NoData value."""
+    if (
+        src.count != 1
+        or src.dtypes[0] != expected_dtype
+        or src.nodata != 0
+    ):
         raise ValueError(
             f"Unexpected data type or NoData for {asset_name}."
         )

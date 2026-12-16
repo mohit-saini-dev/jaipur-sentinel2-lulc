@@ -14,13 +14,13 @@ SPEC.loader.exec_module(MODULE)
 
 class TestSourceMetadata(unittest.TestCase):
 
-    def validate_raster(self, dtype, nodata, expected_dtype, asset_name):
+    def validate_raster(self, dtype, nodata, expected_dtype, asset_name, count=1):
         with MemoryFile() as memory_file:
             with memory_file.open(
                 driver="GTiff",
                 width=10,
                 height=10,
-                count=1,
+                count=count,
                 dtype=dtype,
                 nodata=nodata,
                 crs="EPSG:32643",
@@ -35,6 +35,10 @@ class TestSourceMetadata(unittest.TestCase):
 
     def test_valid_scl_metadata(self):
         self.validate_raster("uint8", 0, "uint8", "SCL")
+
+    def test_multiple_bands_are_rejected(self):
+        with self.assertRaisesRegex(ValueError, "B04"):
+            self.validate_raster("uint16", 0, "uint16", "B04", count=2)
 
     def test_wrong_data_type_is_rejected(self):
         with self.assertRaisesRegex(ValueError, "B04"):
