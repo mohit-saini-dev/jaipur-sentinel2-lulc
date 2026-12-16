@@ -37,6 +37,13 @@ class TestNormalizedDifference(unittest.TestCase):
         self.assertAlmostEqual(result[0], 0.6)
         self.assertTrue(np.isnan(result[1]))
 
+    def test_mismatched_input_shapes_are_rejected(self):
+        first = np.ones((2, 2), dtype=np.float32)
+        second = np.ones((2,), dtype=np.float32)
+
+        with self.assertRaisesRegex(ValueError, "shapes must match"):
+            MODULE.safe_normalized_difference(first, second)
+
     def test_output_dtype(self):
         first = np.array([0.8, 0.6], dtype=np.float64)
         second = np.array([0.2, 0.4], dtype=np.float64)

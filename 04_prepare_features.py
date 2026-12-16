@@ -168,6 +168,14 @@ def read_scl(scene):
 
 def safe_normalized_difference(first, second):
     """Calculate (first - second) / (first + second), avoiding invalid values."""
+    first = np.asarray(first)
+    second = np.asarray(second)
+
+    if first.shape != second.shape:
+        raise ValueError(
+            f"Input shapes must match; received {first.shape} and {second.shape}"
+        )
+
     denominator = first + second
     result = np.full(first.shape, np.nan, dtype=np.float32)
 
