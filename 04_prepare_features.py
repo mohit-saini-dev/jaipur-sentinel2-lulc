@@ -78,6 +78,11 @@ def check_window(src, resolution):
 
 def convert_dn_to_reflectance(raw):
     """Convert Sentinel-2 DN to float32 reflectance; preserve DN 0 as NaN."""
+    if raw.dtype != np.uint16:
+        raise ValueError(
+            f"Sentinel-2 DN input must be uint16; received {raw.dtype}"
+        )
+
     result = np.full(raw.shape, np.nan, dtype=np.float32)
     valid = raw != 0
     result[valid] = (

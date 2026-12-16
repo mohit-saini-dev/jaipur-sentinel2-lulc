@@ -24,6 +24,12 @@ class TestReflectanceConversion(unittest.TestCase):
         self.assertEqual(result[1], 0.0)
         self.assertTrue(np.isnan(result[2]))
 
+    def test_non_uint16_input_is_rejected(self):
+        raw = np.array([1000, 11000], dtype=np.int16)
+
+        with self.assertRaisesRegex(ValueError, "must be uint16"):
+            MODULE.convert_dn_to_reflectance(raw)
+
     def test_output_dtype(self):
         raw = np.array([1000, 15000], dtype=np.uint16)
         result = MODULE.convert_dn_to_reflectance(raw)
