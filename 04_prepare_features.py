@@ -212,6 +212,15 @@ def write_features(features):
                 f"expected {(TARGET_HEIGHT, TARGET_WIDTH)}"
             )
 
+        if (
+            not np.issubdtype(array.dtype, np.number)
+            or np.issubdtype(array.dtype, np.complexfloating)
+        ):
+            raise ValueError(
+                f"Feature {name} must have a real numeric dtype; "
+                f"received {array.dtype}"
+            )
+
     profile = {
         "driver": "GTiff",
         "width": TARGET_WIDTH,
