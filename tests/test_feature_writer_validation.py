@@ -66,6 +66,23 @@ class TestFeatureWriterValidation(unittest.TestCase):
 
         raster_open.assert_not_called()
 
+    def test_positive_infinity_is_rejected_before_writing(self):
+        features = [
+            np.zeros(
+                (MODULE.TARGET_HEIGHT, MODULE.TARGET_WIDTH),
+                dtype=np.float32,
+            )
+            for _ in MODULE.FEATURE_NAMES
+        ]
+        features[0][0, 0] = np.inf
+
+        with patch.object(MODULE.rasterio, "open") as raster_open:
+            with self.assertRaisesRegex(ValueError, "infinite values"):
+                MODULE.write_features(features)
+
+        raster_open.assert_not_called()
+
+
 
 if __name__ == "__main__":
     unittest.main()
