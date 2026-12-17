@@ -230,6 +230,11 @@ def write_features(features):
                 f"received {array.dtype}"
             )
 
+        if np.any(np.isinf(array)):
+            raise ValueError(
+                f"Feature {name} contains infinite values"
+            )
+
     profile = {
         "driver": "GTiff",
         "width": TARGET_WIDTH,
