@@ -98,6 +98,27 @@ class TestFeatureWriterValidation(unittest.TestCase):
 
         raster_open.assert_not_called()
 
+    def test_nan_is_converted_to_nodata_before_writing(self):
+        features = [
+            np.ones(
+                (MODULE.TARGET_HEIGHT, MODULE.TARGET_WIDTH),
+                dtype=np.float32,
+            )
+            for _ in MODULE.FEATURE_NAMES
+        ]
+        features[0][0, 0] = np.nan
+
+        with patch.object(MODULE.rasterio, "open") as raster_open:
+            MODULE.write_features(features)
+
+        written_array = (
+            raster_open.return_value.__enter__.return_value.write
+            .call_args_list[0].args[0]
+        )
+
+        self.assertEqual(written_array[0, 0], MODULE.NODATA)
+        self.assertTrue(np.all(written_array[1:, :] == 1.0))
+
 
 if __name__ == "__main__":
     unittest.main()
