@@ -119,6 +119,28 @@ class TestFeatureWriterValidation(unittest.TestCase):
         self.assertEqual(written_array[0, 0], MODULE.NODATA)
         self.assertTrue(np.all(written_array[1:, :] == 1.0))
 
+    def test_finite_feature_values_are_preserved_when_writing(self):
+        features = [
+            np.full(
+                (MODULE.TARGET_HEIGHT, MODULE.TARGET_WIDTH),
+                0.25,
+                dtype=np.float32,
+            )
+            for _ in MODULE.FEATURE_NAMES
+        ]
+        features[0][0, 0] = 0.75
+        features[0][0, 1] = -0.5
+
+        with patch.object(MODULE.rasterio, "open") as raster_open:
+            MODULE.write_features(features)
+
+        written_array = (
+            raster_open.return_value.__enter__.return_value.write
+            .call_args_list[0].args[0]
+        )
+
+        np.testing.assert_array_equal(written_array, features[0])
+
 
 if __name__ == "__main__":
     unittest.main()
