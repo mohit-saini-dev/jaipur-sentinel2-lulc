@@ -48,6 +48,10 @@ class TestSourceMetadata(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "B08"):
             self.validate_raster("uint16", 1, "uint16", "B08")
 
+    def test_missing_nodata_is_rejected(self):
+        with self.assertRaisesRegex(ValueError, "B04"):
+            self.validate_raster("uint16", None, "uint16", "B04")
+
 
 if __name__ == "__main__":
     unittest.main()
