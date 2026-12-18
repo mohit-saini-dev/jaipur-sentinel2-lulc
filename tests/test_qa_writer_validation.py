@@ -18,6 +18,41 @@ class TestQAWriterValidation(unittest.TestCase):
         shape = (MODULE.TARGET_HEIGHT, MODULE.TARGET_WIDTH)
         return tuple(np.zeros(shape, dtype=bool) for _ in range(3))
 
+    def test_valid_masks_are_written_to_correct_bands(self):
+        source_valid, analysis_valid, review_flag = self.make_masks()
+        source_valid[0, 0] = True
+        source_valid[1, 1] = True
+        source_valid[2, 2] = True
+
+        analysis_valid[1, 1] = True
+        review_flag[2, 2] = True
+
+        with patch.object(MODULE.rasterio, "open") as raster_open:
+            MODULE.write_qa(source_valid, analysis_valid, review_flag)
+
+        dst = raster_open.return_value.__enter__.return_value
+
+        self.assertEqual(raster_open.call_args.args, (MODULE.QA_PATH, "w"))
+        self.assertEqual(raster_open.call_args.kwargs["count"], 3)
+        self.assertEqual(raster_open.call_args.kwargs["dtype"], "uint8")
+        self.assertEqual(dst.write.call_count, 3)
+
+        for index, expected in enumerate(
+            (source_valid, analysis_valid, review_flag), start=1
+        ):
+            written_array, band = dst.write.call_args_list[index - 1].args
+            np.testing.assert_array_equal(written_array, expected.astype(np.uint8))
+            self.assertEqual(band, index)
+
+        self.assertEqual(
+            [item.args for item in dst.set_band_description.call_args_list],
+            [
+                (1, "source_data_valid"),
+                (2, "primary_analysis_valid"),
+                (3, "scl_review_flag"),
+            ],
+        )
+
     def test_wrong_source_valid_shape_is_rejected(self):
         source_valid, analysis_valid, review_flag = self.make_masks()
         source_valid = source_valid[:-1, :]
