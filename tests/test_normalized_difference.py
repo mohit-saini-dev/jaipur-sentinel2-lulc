@@ -37,6 +37,16 @@ class TestNormalizedDifference(unittest.TestCase):
         self.assertAlmostEqual(result[0], 0.6)
         self.assertTrue(np.isnan(result[1]))
 
+    def test_infinite_inputs_return_nan(self):
+        first = np.array([np.inf, 0.8, 0.6], dtype=np.float32)
+        second = np.array([0.2, -np.inf, 0.4], dtype=np.float32)
+
+        result = MODULE.safe_normalized_difference(first, second)
+
+        self.assertTrue(np.isnan(result[0]))
+        self.assertTrue(np.isnan(result[1]))
+        self.assertAlmostEqual(result[2], 0.2)
+
     def test_mismatched_input_shapes_are_rejected(self):
         first = np.ones((2, 2), dtype=np.float32)
         second = np.ones((2,), dtype=np.float32)
