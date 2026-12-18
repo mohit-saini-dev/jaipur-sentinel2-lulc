@@ -1,5 +1,6 @@
 import unittest
 import numpy as np
+from unittest.mock import MagicMock, patch
 
 from importlib.util import module_from_spec, spec_from_file_location
 from pathlib import Path
@@ -40,6 +41,39 @@ class TestReflectanceConversion(unittest.TestCase):
         result = MODULE.convert_dn_to_reflectance(raw)
         self.assertGreater(result[0], 1.0)
 
+
+class TestReflectanceReading(unittest.TestCase):
+
+    def test_reads_requested_band_using_10m_window(self):
+        raw = np.array([[1000, 11000]], dtype=np.uint16)
+
+        source = MagicMock()
+        source.read.return_value = raw
+
+        scene = MagicMock()
+        scene.assets = {"B04": MagicMock(href="B04_asset_href")}
+
+        expected_window = object()
+
+        with (
+            patch.object(MODULE.rasterio, "open") as raster_open,
+            patch.object(
+                MODULE, "check_window",
+                return_value=(expected_window, MODULE.TARGET_TRANSFORM)
+            ) as check_window,
+            patch.object(MODULE, "check_source_metadata") as metadata_check,
+        ):
+            raster_open.return_value.__enter__.return_value = source
+
+            result = MODULE.read_reflectance(scene, "B04")
+
+        raster_open.assert_called_once_with("B04_asset_href")
+        check_window.assert_called_once_with(source, 10)
+        metadata_check.assert_called_once_with(source, "uint16", "B04")
+        source.read.assert_called_once_with(1, window=expected_window)
+
+        np.testing.assert_allclose(result, [[0.0, 1.0]])
+        self.assertEqual(result.dtype, np.float32)
 
 if __name__ == "__main__":
     unittest.main()
