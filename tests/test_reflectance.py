@@ -36,6 +36,14 @@ class TestReflectanceConversion(unittest.TestCase):
         result = MODULE.convert_dn_to_reflectance(raw)
         self.assertEqual(result.dtype, np.float32)
 
+    def test_empty_uint16_array_returns_empty_float32(self):
+        raw = np.array([], dtype=np.uint16)
+
+        result = MODULE.convert_dn_to_reflectance(raw)
+
+        self.assertEqual(result.shape, (0,))
+        self.assertEqual(result.dtype, np.float32)
+
     def test_values_above_one_are_preserved(self):
         raw = np.array([12000], dtype=np.uint16)
         result = MODULE.convert_dn_to_reflectance(raw)
