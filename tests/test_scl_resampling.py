@@ -20,6 +20,9 @@ class TestSCLResampling(unittest.TestCase):
         source = MagicMock()
         source.read.return_value = raw
 
+        scene = MagicMock()
+        scene.assets["SCL"].href = "sentinel_scl_test.tif"
+
         expected_window = object()
         expected_transform = MODULE.Affine(
             20, 0, 571500,
@@ -34,7 +37,7 @@ class TestSCLResampling(unittest.TestCase):
             patch.object(
                 MODULE, "check_window",
                 return_value=(expected_window, expected_transform),
-            ),
+            ) as grid_check,
             patch.object(MODULE, "check_source_metadata") as metadata_check,
             patch.object(
                 MODULE, "reproject", side_effect=fake_reproject
@@ -42,7 +45,7 @@ class TestSCLResampling(unittest.TestCase):
         ):
             raster_open.return_value.__enter__.return_value = source
 
-            result = MODULE.read_scl(MagicMock())
+            result = MODULE.read_scl(scene)
 
         self.assertEqual(
             result.shape,
@@ -53,6 +56,8 @@ class TestSCLResampling(unittest.TestCase):
         self.assertEqual(result[0, 1], 0)
 
         source.read.assert_called_once_with(1, window=expected_window)
+        raster_open.assert_called_once_with("sentinel_scl_test.tif")
+        grid_check.assert_called_once_with(source, 20)
         metadata_check.assert_called_once_with(source, "uint8", "SCL")
 
         kwargs = reproject.call_args.kwargs
