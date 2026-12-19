@@ -75,5 +75,32 @@ class TestReflectanceReading(unittest.TestCase):
         np.testing.assert_allclose(result, [[0.0, 1.0]])
         self.assertEqual(result.dtype, np.float32)
 
+    def test_invalid_metadata_prevents_pixel_reading(self):
+        source = MagicMock()
+
+        scene = MagicMock()
+        scene.assets = {"B04": MagicMock(href="B04_asset_href")}
+
+        with (
+            patch.object(MODULE.rasterio, "open") as raster_open,
+            patch.object(
+                MODULE,
+                "check_window",
+                return_value=(object(), MODULE.TARGET_TRANSFORM),
+            ) as check_window,
+            patch.object(
+                MODULE,
+                "check_source_metadata",
+                side_effect=ValueError("Unexpected data type or NoData for B04."),
+            ),
+        ):
+            raster_open.return_value.__enter__.return_value = source
+
+            with self.assertRaisesRegex(ValueError, "B04"):
+                MODULE.read_reflectance(scene, "B04")
+
+        check_window.assert_called_once_with(source, 10)
+        source.read.assert_not_called()
+
 if __name__ == "__main__":
     unittest.main()
