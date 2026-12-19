@@ -83,5 +83,34 @@ class TestContinuousResampling(unittest.TestCase):
         self.assertEqual(kwargs["dst_crs"], MODULE.TARGET_CRS)
 
 
+    def test_invalid_metadata_prevents_pixel_reading(self):
+        source = unittest.mock.MagicMock()
+        scene = unittest.mock.MagicMock()
+        scene.assets = {"B11": unittest.mock.MagicMock(href="B11_asset_href")}
+
+        with (
+            patch.object(MODULE.rasterio, "open") as raster_open,
+            patch.object(
+                MODULE,
+                "check_window",
+                return_value=(object(), MODULE.TARGET_TRANSFORM),
+            ) as check_window,
+            patch.object(
+                MODULE,
+                "check_source_metadata",
+                side_effect=ValueError("Unexpected data type or NoData for B11."),
+            ),
+            patch.object(MODULE, "reproject") as reproject,
+        ):
+            raster_open.return_value.__enter__.return_value = source
+
+            with self.assertRaisesRegex(ValueError, "B11"):
+                MODULE.read_resampled_continuous(scene, "B11")
+
+        check_window.assert_called_once_with(source, 20)
+        source.read.assert_not_called()
+        reproject.assert_not_called()
+
+
 if __name__ == "__main__":
     unittest.main()
