@@ -26,3 +26,31 @@ def classify_geometry_against_footprint(geometry, footprint):
         return "partial_overlap"
 
     return "outside"
+
+
+def clip_geometry_to_footprint(geometry, footprint):
+    """
+    Return the portion of a geometry inside a raster footprint.
+
+    Both geometries must use the same coordinate reference system.
+
+    Returns:
+        A clipped geometry, or None when there is no intersection.
+
+    Raises:
+        ValueError: If either geometry is missing, empty, or invalid.
+    """
+    status = classify_geometry_against_footprint(geometry, footprint)
+
+    if status == "outside":
+        return None
+
+    if status == "inside":
+        return geometry
+
+    clipped = geometry.intersection(footprint)
+
+    if clipped.is_empty:
+        return None
+
+    return clipped
