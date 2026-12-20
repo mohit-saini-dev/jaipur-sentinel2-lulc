@@ -54,3 +54,31 @@ def clip_geometry_to_footprint(geometry, footprint):
         return None
 
     return clipped
+
+
+def summarize_geometry_eligibility(geometries, footprint):
+    """
+    Count geometries by their spatial relationship to a raster footprint.
+
+    Every geometry is validated using classify_geometry_against_footprint.
+
+    Returns:
+        Dictionary containing counts for inside, partial_overlap, and outside.
+
+    Raises:
+        ValueError: If the footprint or any geometry is missing,
+                    empty, or invalid.
+    """
+    summary = {
+        "inside": 0,
+        "partial_overlap": 0,
+        "outside": 0,
+    }
+
+    for geometry in geometries:
+        status = classify_geometry_against_footprint(
+            geometry, footprint
+        )
+        summary[status] += 1
+
+    return summary

@@ -2,7 +2,7 @@ import unittest
 
 from shapely.geometry import Polygon, box
 
-from spatial_validation import classify_geometry_against_footprint, clip_geometry_to_footprint
+from spatial_validation import classify_geometry_against_footprint, clip_geometry_to_footprint, summarize_geometry_eligibility
 
 
 class TestSpatialValidation(unittest.TestCase):
@@ -118,4 +118,63 @@ class TestGeometryClipping(unittest.TestCase):
         with self.assertRaises(ValueError):
             clip_geometry_to_footprint(
                 geometry, self.footprint
+            )
+
+
+class TestGeometryEligibilitySummary(unittest.TestCase):
+
+    def setUp(self):
+        self.footprint = box(0, 0, 100, 100)
+
+    def test_counts_all_spatial_categories(self):
+        geometries = [
+            box(10, 10, 30, 30),
+            box(80, 80, 120, 120),
+            box(110, 110, 130, 130),
+            box(40, 40, 60, 60),
+        ]
+
+        summary = summarize_geometry_eligibility(
+            geometries, self.footprint
+        )
+
+        self.assertEqual(
+            summary,
+            {
+                "inside": 2,
+                "partial_overlap": 1,
+                "outside": 1,
+            },
+        )
+
+    def test_empty_input_returns_zero_counts(self):
+        summary = summarize_geometry_eligibility(
+            [], self.footprint
+        )
+
+        self.assertEqual(
+            summary,
+            {
+                "inside": 0,
+                "partial_overlap": 0,
+                "outside": 0,
+            },
+        )
+
+    def test_invalid_geometry_is_rejected(self):
+        invalid_geometry = Polygon([
+            (0, 0), (2, 2), (0, 2), (2, 0), (0, 0)
+        ])
+
+        with self.assertRaises(ValueError):
+            summarize_geometry_eligibility(
+                [box(10, 10, 20, 20), invalid_geometry],
+                self.footprint,
+            )
+
+    def test_missing_geometry_is_rejected(self):
+        with self.assertRaises(ValueError):
+            summarize_geometry_eligibility(
+                [box(10, 10, 20, 20), None],
+                self.footprint,
             )
