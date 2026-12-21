@@ -18,3 +18,6 @@ CANDIDATE_CLASSES = (
     "built_up",
     "barren",
 )
+
+# Initial QA screening threshold; does not alter candidate locations.
+MIN_CANDIDATE_SEPARATION_M = 100.0
