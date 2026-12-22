@@ -1,0 +1,251 @@
+candidate_id,zone_name,candidate_class,center_predicted_class,neighborhood_dominant_class,neighborhood_agreement_pct,valid_pixels_5x5,training_overlap,screening_note
+C001,01,unassigned,Vegetation,Vegetation,76.0,25,False,Neighbourhood agreement below 80%
+C002,01,unassigned,Vegetation,Vegetation,84.0,25,False,Check FCC imagery; prediction is preliminary
+C003,01,unassigned,Barren,Vegetation,60.0,25,False,Neighbourhood agreement below 80%
+C004,01,unassigned,Barren,Built-up,76.0,25,False,Neighbourhood agreement below 80%
+C005,01,unassigned,Vegetation,Barren,44.0,25,False,Neighbourhood agreement below 80%
+C006,01,unassigned,Built-up,Barren,44.0,25,False,Neighbourhood agreement below 80%
+C007,01,unassigned,Built-up,Barren,64.0,25,False,Neighbourhood agreement below 80%
+C008,01,unassigned,Vegetation,Vegetation,72.0,25,False,Neighbourhood agreement below 80%
+C009,01,unassigned,Vegetation,Vegetation,80.0,25,False,Check FCC imagery; prediction is preliminary
+C010,01,unassigned,Vegetation,Vegetation,96.0,25,False,Check FCC imagery; prediction is preliminary
+C011,01,unassigned,Built-up,Built-up,64.0,25,False,Neighbourhood agreement below 80%
+C012,01,unassigned,Barren,Barren,48.0,25,False,Neighbourhood agreement below 80%
+C013,01,unassigned,Built-up,Built-up,92.0,25,False,Check FCC imagery; prediction is preliminary
+C014,01,unassigned,Barren,Barren,52.0,25,False,Neighbourhood agreement below 80%
+C015,01,unassigned,Built-up,Built-up,56.0,25,False,Neighbourhood agreement below 80%
+C016,01,unassigned,Barren,Vegetation,92.0,25,False,Check FCC imagery; prediction is preliminary
+C017,01,unassigned,Vegetation,Vegetation,48.0,25,False,Neighbourhood agreement below 80%
+C018,01,unassigned,Vegetation,Vegetation,88.0,25,False,Check FCC imagery; prediction is preliminary
+C019,01,unassigned,Vegetation,Vegetation,88.0,25,False,Check FCC imagery; prediction is preliminary
+C020,01,unassigned,Built-up,Built-up,92.0,25,False,Check FCC imagery; prediction is preliminary
+C021,01,unassigned,Vegetation,Vegetation,76.0,25,False,Neighbourhood agreement below 80%
+C022,01,unassigned,Vegetation,Vegetation,56.0,25,False,Neighbourhood agreement below 80%
+C023,01,unassigned,Barren,Barren,68.0,25,False,Neighbourhood agreement below 80%
+C024,01,unassigned,Vegetation,Vegetation,80.0,25,False,Check FCC imagery; prediction is preliminary
+C025,01,unassigned,Vegetation,Vegetation,92.0,25,False,Check FCC imagery; prediction is preliminary
+C026,01,unassigned,Vegetation,Barren,68.0,25,False,Neighbourhood agreement below 80%
+C027,01,unassigned,Built-up,Barren,60.0,25,False,Neighbourhood agreement below 80%
+C028,01,unassigned,Barren,Barren,80.0,25,False,Check FCC imagery; prediction is preliminary
+C029,02,unassigned,Vegetation,Vegetation,68.0,25,False,Neighbourhood agreement below 80%
+C030,02,unassigned,Barren,Barren,76.0,25,False,Neighbourhood agreement below 80%
+C031,02,unassigned,Vegetation,Vegetation,96.0,25,False,Check FCC imagery; prediction is preliminary
+C032,02,unassigned,Barren,Barren,72.0,25,False,Neighbourhood agreement below 80%
+C033,02,unassigned,Vegetation,Vegetation,48.0,25,False,Neighbourhood agreement below 80%
+C034,02,unassigned,Barren,Barren,52.0,25,False,Neighbourhood agreement below 80%
+C035,02,unassigned,Barren,Barren,80.0,25,False,Check FCC imagery; prediction is preliminary
+C036,02,unassigned,Vegetation,Vegetation,100.0,25,False,Check FCC imagery; prediction is preliminary
+C037,03,unassigned,Barren,Vegetation,80.0,25,False,Check FCC imagery; prediction is preliminary
+C038,03,unassigned,Vegetation,Vegetation,92.0,25,False,Check FCC imagery; prediction is preliminary
+C039,03,unassigned,Vegetation,Barren,56.0,25,False,Neighbourhood agreement below 80%
+C040,03,unassigned,Barren,Barren,84.0,25,False,Check FCC imagery; prediction is preliminary
+C041,03,unassigned,Barren,Barren,64.0,25,False,Neighbourhood agreement below 80%
+C042,03,unassigned,Built-up,Built-up,60.0,25,False,Neighbourhood agreement below 80%
+C043,03,unassigned,Built-up,Built-up,72.0,25,False,Neighbourhood agreement below 80%
+C044,03,unassigned,Barren,Barren,60.0,25,False,Neighbourhood agreement below 80%
+C045,03,unassigned,Barren,Barren,76.0,25,False,Neighbourhood agreement below 80%
+C046,03,unassigned,Vegetation,Vegetation,92.0,25,False,Check FCC imagery; prediction is preliminary
+C047,03,unassigned,Vegetation,Vegetation,84.0,25,False,Check FCC imagery; prediction is preliminary
+C048,03,unassigned,Vegetation,Vegetation,84.0,25,False,Check FCC imagery; prediction is preliminary
+C049,03,unassigned,Barren,Barren,44.0,25,False,Neighbourhood agreement below 80%
+C050,03,unassigned,Barren,Barren,48.0,25,False,Neighbourhood agreement below 80%
+C051,03,unassigned,Barren,Barren,60.0,25,False,Neighbourhood agreement below 80%
+C052,03,unassigned,Vegetation,Barren,60.0,25,False,Neighbourhood agreement below 80%
+C053,04,unassigned,Barren,Barren,92.0,25,False,Check FCC imagery; prediction is preliminary
+C054,04,unassigned,Barren,Barren,48.0,25,False,Neighbourhood agreement below 80%
+C055,04,unassigned,Barren,Vegetation,76.0,25,False,Neighbourhood agreement below 80%
+C056,04,unassigned,Built-up,Barren,60.0,25,False,Neighbourhood agreement below 80%
+C057,04,unassigned,Barren,Barren,48.0,25,False,Neighbourhood agreement below 80%
+C058,04,unassigned,Barren,Barren,76.0,25,False,Neighbourhood agreement below 80%
+C059,04,unassigned,Vegetation,Vegetation,64.0,25,False,Neighbourhood agreement below 80%
+C060,04,unassigned,Barren,Barren,84.0,25,False,Check FCC imagery; prediction is preliminary
+C061,04,unassigned,Barren,Barren,72.0,25,True,Overlaps existing training polygon
+C062,04,unassigned,Barren,Barren,72.0,25,False,Neighbourhood agreement below 80%
+C063,04,unassigned,Built-up,Built-up,64.0,25,False,Neighbourhood agreement below 80%
+C064,04,unassigned,Vegetation,Barren,80.0,25,True,Overlaps existing training polygon
+C065,04,unassigned,Built-up,Built-up,76.0,25,False,Neighbourhood agreement below 80%
+C066,04,unassigned,Built-up,Built-up,68.0,25,False,Neighbourhood agreement below 80%
+C067,04,unassigned,Barren,Barren,56.0,25,False,Neighbourhood agreement below 80%
+C068,04,unassigned,Barren,Barren,76.0,25,False,Neighbourhood agreement below 80%
+C069,05,unassigned,Barren,Barren,92.0,25,False,Check FCC imagery; prediction is preliminary
+C070,05,unassigned,Barren,Barren,60.0,25,False,Neighbourhood agreement below 80%
+C071,05,unassigned,Vegetation,Vegetation,92.0,25,False,Check FCC imagery; prediction is preliminary
+C072,05,unassigned,Vegetation,Vegetation,60.0,25,False,Neighbourhood agreement below 80%
+C073,05,unassigned,Barren,Barren,68.0,25,False,Neighbourhood agreement below 80%
+C074,05,unassigned,Barren,Barren,56.0,25,False,Neighbourhood agreement below 80%
+C075,05,unassigned,Barren,Barren,64.0,25,False,Neighbourhood agreement below 80%
+C076,05,unassigned,Barren,Built-up,56.0,25,False,Neighbourhood agreement below 80%
+C077,05,unassigned,Barren,Built-up,56.0,25,False,Neighbourhood agreement below 80%
+C078,05,unassigned,Built-up,Built-up,80.0,25,False,Check FCC imagery; prediction is preliminary
+C079,05,unassigned,Barren,Vegetation,48.0,25,False,Neighbourhood agreement below 80%
+C080,05,unassigned,Vegetation,Vegetation,56.0,25,False,Neighbourhood agreement below 80%
+C081,05,unassigned,Vegetation,Vegetation,84.0,25,False,Check FCC imagery; prediction is preliminary
+C082,05,unassigned,Vegetation,Vegetation,80.0,25,False,Check FCC imagery; prediction is preliminary
+C083,05,unassigned,Barren,Barren,72.0,25,True,Overlaps existing training polygon
+C084,05,unassigned,Barren,Barren,72.0,25,False,Neighbourhood agreement below 80%
+C085,05,unassigned,Barren,Barren,84.0,25,False,Check FCC imagery; prediction is preliminary
+C086,05,unassigned,Vegetation,Barren,84.0,25,False,Check FCC imagery; prediction is preliminary
+C087,05,unassigned,Barren,Barren,60.0,25,False,Neighbourhood agreement below 80%
+C088,05,unassigned,Barren,Barren,60.0,25,False,Neighbourhood agreement below 80%
+C089,05,unassigned,Vegetation,Barren,60.0,25,False,Neighbourhood agreement below 80%
+C090,05,unassigned,Barren,Barren,60.0,25,False,Neighbourhood agreement below 80%
+C091,05,unassigned,Barren,Built-up,64.0,25,False,Neighbourhood agreement below 80%
+C092,05,unassigned,Vegetation,Vegetation,100.0,25,False,Check FCC imagery; prediction is preliminary
+C093,05,unassigned,Barren,Barren,76.0,25,False,Neighbourhood agreement below 80%
+C094,05,unassigned,Vegetation,Barren,56.0,25,False,Neighbourhood agreement below 80%
+C095,05,unassigned,Vegetation,Barren,56.0,25,False,Neighbourhood agreement below 80%
+C096,05,unassigned,Vegetation,Barren,64.0,25,False,Neighbourhood agreement below 80%
+C097,05,unassigned,Built-up,Barren,48.0,25,False,Neighbourhood agreement below 80%
+C098,05,unassigned,Barren,Barren,64.0,25,False,Neighbourhood agreement below 80%
+C099,05,unassigned,Barren,Barren,64.0,25,False,Neighbourhood agreement below 80%
+C100,05,unassigned,Barren,Barren,56.0,25,False,Neighbourhood agreement below 80%
+C101,05,unassigned,Vegetation,Vegetation,100.0,25,False,Check FCC imagery; prediction is preliminary
+C102,06,unassigned,Built-up,Built-up,72.0,25,False,Neighbourhood agreement below 80%
+C103,06,unassigned,Vegetation,Vegetation,88.0,25,False,Check FCC imagery; prediction is preliminary
+C104,06,unassigned,Vegetation,Vegetation,84.0,25,False,Check FCC imagery; prediction is preliminary
+C105,06,unassigned,Vegetation,Vegetation,64.0,25,False,Neighbourhood agreement below 80%
+C106,06,unassigned,Barren,Vegetation,68.0,25,False,Neighbourhood agreement below 80%
+C107,06,unassigned,Vegetation,Barren,56.0,25,False,Neighbourhood agreement below 80%
+C108,06,unassigned,Built-up,Built-up,84.0,25,False,Check FCC imagery; prediction is preliminary
+C109,06,unassigned,Vegetation,Vegetation,80.0,25,False,Check FCC imagery; prediction is preliminary
+C110,06,unassigned,Built-up,Vegetation,72.0,25,False,Neighbourhood agreement below 80%
+C111,06,unassigned,Vegetation,Vegetation,88.0,25,False,Check FCC imagery; prediction is preliminary
+C112,06,unassigned,Vegetation,Barren,48.0,25,False,Neighbourhood agreement below 80%
+C113,06,unassigned,Built-up,Built-up,80.0,25,False,Check FCC imagery; prediction is preliminary
+C114,06,unassigned,Vegetation,Vegetation,100.0,25,False,Check FCC imagery; prediction is preliminary
+C115,06,unassigned,Vegetation,Vegetation,84.0,25,False,Check FCC imagery; prediction is preliminary
+C116,06,unassigned,Vegetation,Vegetation,72.0,25,True,Overlaps existing training polygon
+C117,06,unassigned,Water,Water,100.0,25,False,Check FCC imagery; prediction is preliminary
+C118,06,unassigned,Barren,Vegetation,52.0,25,False,Neighbourhood agreement below 80%
+C119,06,unassigned,Vegetation,Vegetation,100.0,25,True,Overlaps existing training polygon
+C120,06,unassigned,Barren,Barren,56.0,25,False,Neighbourhood agreement below 80%
+C121,06,unassigned,Vegetation,Vegetation,68.0,25,False,Neighbourhood agreement below 80%
+C122,06,unassigned,Built-up,Built-up,72.0,25,False,Neighbourhood agreement below 80%
+C123,06,unassigned,Vegetation,Vegetation,88.0,25,False,Check FCC imagery; prediction is preliminary
+C124,06,unassigned,Vegetation,Vegetation,60.0,25,True,Overlaps existing training polygon
+C125,06,unassigned,Vegetation,Vegetation,64.0,25,False,Neighbourhood agreement below 80%
+C126,06,unassigned,Water,Water,100.0,25,True,Overlaps existing training polygon
+C127,06,unassigned,Barren,Built-up,48.0,25,False,Neighbourhood agreement below 80%
+C128,06,unassigned,Barren,Barren,56.0,25,False,Neighbourhood agreement below 80%
+C129,06,unassigned,Vegetation,Vegetation,92.0,25,False,Check FCC imagery; prediction is preliminary
+C130,06,unassigned,Barren,Barren,68.0,25,False,Neighbourhood agreement below 80%
+C131,06,unassigned,Vegetation,Vegetation,88.0,25,False,Check FCC imagery; prediction is preliminary
+C132,06,unassigned,Barren,Barren,60.0,25,False,Neighbourhood agreement below 80%
+C133,07,unassigned,Vegetation,Vegetation,84.0,25,False,Check FCC imagery; prediction is preliminary
+C134,07,unassigned,Vegetation,Vegetation,92.0,25,False,Check FCC imagery; prediction is preliminary
+C135,07,unassigned,Vegetation,Vegetation,80.0,25,False,Check FCC imagery; prediction is preliminary
+C136,07,unassigned,Vegetation,Vegetation,88.0,25,False,Check FCC imagery; prediction is preliminary
+C137,07,unassigned,Built-up,Barren,60.0,25,False,Neighbourhood agreement below 80%
+C138,07,unassigned,Vegetation,Vegetation,88.0,25,False,Check FCC imagery; prediction is preliminary
+C139,07,unassigned,Barren,Vegetation,52.0,25,False,Neighbourhood agreement below 80%
+C140,07,unassigned,Vegetation,Vegetation,88.0,25,False,Check FCC imagery; prediction is preliminary
+C141,07,unassigned,Vegetation,Barren,56.0,25,False,Neighbourhood agreement below 80%
+C142,07,unassigned,Vegetation,Vegetation,100.0,25,False,Check FCC imagery; prediction is preliminary
+C143,07,unassigned,Vegetation,Barren,48.0,25,False,Neighbourhood agreement below 80%
+C144,07,unassigned,Vegetation,Vegetation,72.0,25,False,Neighbourhood agreement below 80%
+C145,07,unassigned,Vegetation,Vegetation,100.0,25,False,Check FCC imagery; prediction is preliminary
+C146,07,unassigned,Vegetation,Vegetation,80.0,25,False,Check FCC imagery; prediction is preliminary
+C147,07,unassigned,Vegetation,Vegetation,52.0,25,False,Neighbourhood agreement below 80%
+C148,07,unassigned,Vegetation,Barren,60.0,25,False,Neighbourhood agreement below 80%
+C149,07,unassigned,Vegetation,Vegetation,88.0,25,False,Check FCC imagery; prediction is preliminary
+C150,07,unassigned,Barren,Barren,56.0,25,False,Neighbourhood agreement below 80%
+C151,07,unassigned,Vegetation,Vegetation,72.0,25,False,Neighbourhood agreement below 80%
+C152,07,unassigned,Vegetation,Vegetation,88.0,25,False,Check FCC imagery; prediction is preliminary
+C153,07,unassigned,Barren,Barren,68.0,25,False,Neighbourhood agreement below 80%
+C154,07,unassigned,Vegetation,Vegetation,100.0,25,False,Check FCC imagery; prediction is preliminary
+C155,07,unassigned,Barren,Vegetation,88.0,25,False,Check FCC imagery; prediction is preliminary
+C156,07,unassigned,Vegetation,Vegetation,96.0,25,False,Check FCC imagery; prediction is preliminary
+C157,07,unassigned,Vegetation,Vegetation,100.0,25,False,Check FCC imagery; prediction is preliminary
+C158,07,unassigned,Vegetation,Vegetation,68.0,25,False,Neighbourhood agreement below 80%
+C159,07,unassigned,Barren,Vegetation,80.0,25,False,Check FCC imagery; prediction is preliminary
+C160,07,unassigned,Vegetation,Barren,60.0,25,False,Neighbourhood agreement below 80%
+C161,07,unassigned,Vegetation,Vegetation,96.0,25,False,Check FCC imagery; prediction is preliminary
+C162,07,unassigned,Vegetation,Vegetation,100.0,25,False,Check FCC imagery; prediction is preliminary
+C163,07,unassigned,Vegetation,Vegetation,100.0,25,False,Check FCC imagery; prediction is preliminary
+C164,07,unassigned,Barren,Vegetation,56.0,25,False,Neighbourhood agreement below 80%
+C165,07,unassigned,Vegetation,Barren,52.0,25,False,Neighbourhood agreement below 80%
+C166,07,unassigned,Barren,Barren,52.0,25,False,Neighbourhood agreement below 80%
+C167,07,unassigned,Built-up,Vegetation,52.0,25,False,Neighbourhood agreement below 80%
+C168,07,unassigned,Vegetation,Vegetation,88.0,25,False,Check FCC imagery; prediction is preliminary
+C169,07,unassigned,Water,Water,88.0,25,False,Check FCC imagery; prediction is preliminary
+C170,07,unassigned,Barren,Barren,64.0,25,False,Neighbourhood agreement below 80%
+C171,07,unassigned,Barren,Barren,80.0,25,False,Check FCC imagery; prediction is preliminary
+C172,07,unassigned,Barren,Built-up,56.0,25,False,Neighbourhood agreement below 80%
+C173,07,unassigned,Barren,Vegetation,80.0,25,False,Check FCC imagery; prediction is preliminary
+C174,07,unassigned,Barren,Barren,76.0,25,False,Neighbourhood agreement below 80%
+C175,07,unassigned,Vegetation,Vegetation,72.0,25,False,Neighbourhood agreement below 80%
+C176,07,unassigned,Vegetation,Vegetation,52.0,25,False,Neighbourhood agreement below 80%
+C177,07,unassigned,Built-up,Vegetation,88.0,25,False,Check FCC imagery; prediction is preliminary
+C178,07,unassigned,Barren,Barren,68.0,25,False,Neighbourhood agreement below 80%
+C179,07,unassigned,Vegetation,Barren,52.0,25,False,Neighbourhood agreement below 80%
+C180,07,unassigned,Vegetation,Vegetation,56.0,25,False,Neighbourhood agreement below 80%
+C181,07,unassigned,Vegetation,Vegetation,64.0,25,False,Neighbourhood agreement below 80%
+C182,07,unassigned,Vegetation,Vegetation,96.0,25,False,Check FCC imagery; prediction is preliminary
+C183,07,unassigned,Vegetation,Vegetation,92.0,25,False,Check FCC imagery; prediction is preliminary
+C184,07,unassigned,Barren,Barren,72.0,25,False,Neighbourhood agreement below 80%
+C185,07,unassigned,Vegetation,Vegetation,84.0,25,False,Check FCC imagery; prediction is preliminary
+C186,07,unassigned,Barren,Vegetation,72.0,25,False,Neighbourhood agreement below 80%
+C187,08,unassigned,Built-up,Built-up,92.0,25,False,Check FCC imagery; prediction is preliminary
+C188,08,unassigned,Barren,Barren,68.0,25,False,Neighbourhood agreement below 80%
+C189,08,unassigned,Built-up,Built-up,80.0,25,False,Check FCC imagery; prediction is preliminary
+C190,08,unassigned,Vegetation,Vegetation,56.0,25,False,Neighbourhood agreement below 80%
+C191,08,unassigned,Vegetation,Barren,64.0,25,False,Neighbourhood agreement below 80%
+C192,08,unassigned,Built-up,Vegetation,52.0,25,False,Neighbourhood agreement below 80%
+C193,08,unassigned,Vegetation,Vegetation,64.0,25,False,Neighbourhood agreement below 80%
+C194,08,unassigned,Vegetation,Barren,88.0,25,False,Check FCC imagery; prediction is preliminary
+C195,08,unassigned,Barren,Vegetation,84.0,25,False,Check FCC imagery; prediction is preliminary
+C196,10,unassigned,Vegetation,Vegetation,76.0,25,False,Neighbourhood agreement below 80%
+C197,10,unassigned,Built-up,Built-up,52.0,25,False,Neighbourhood agreement below 80%
+C198,10,unassigned,Barren,Vegetation,80.0,25,False,Check FCC imagery; prediction is preliminary
+C199,10,unassigned,Barren,Vegetation,56.0,25,False,Neighbourhood agreement below 80%
+C200,10,unassigned,Vegetation,Vegetation,88.0,25,False,Check FCC imagery; prediction is preliminary
+C201,10,unassigned,Vegetation,Vegetation,52.0,25,False,Neighbourhood agreement below 80%
+C202,10,unassigned,Vegetation,Barren,52.0,25,False,Neighbourhood agreement below 80%
+C203,10,unassigned,Vegetation,Vegetation,72.0,25,False,Neighbourhood agreement below 80%
+C204,10,unassigned,Built-up,Vegetation,76.0,25,False,Neighbourhood agreement below 80%
+C205,10,unassigned,Vegetation,Vegetation,56.0,25,False,Neighbourhood agreement below 80%
+C206,10,unassigned,Barren,Barren,72.0,25,False,Neighbourhood agreement below 80%
+C207,10,unassigned,Vegetation,Vegetation,76.0,25,False,Neighbourhood agreement below 80%
+C208,10,unassigned,Vegetation,Barren,64.0,25,False,Neighbourhood agreement below 80%
+C209,10,unassigned,Barren,Barren,60.0,25,False,Neighbourhood agreement below 80%
+C210,10,unassigned,Vegetation,Vegetation,76.0,25,False,Neighbourhood agreement below 80%
+C211,10,unassigned,Vegetation,Barren,60.0,25,False,Neighbourhood agreement below 80%
+C212,11B,unassigned,Barren,Built-up,52.0,25,False,Neighbourhood agreement below 80%
+C213,11B,unassigned,Vegetation,Vegetation,64.0,25,False,Neighbourhood agreement below 80%
+C214,11B,unassigned,Vegetation,Vegetation,92.0,25,False,Check FCC imagery; prediction is preliminary
+C215,11B,unassigned,Vegetation,Vegetation,48.0,25,False,Neighbourhood agreement below 80%
+C216,11B,unassigned,Barren,Barren,60.0,25,False,Neighbourhood agreement below 80%
+C217,11B,unassigned,Barren,Barren,44.0,25,False,Neighbourhood agreement below 80%
+C218,11B,unassigned,Barren,Barren,60.0,25,False,Neighbourhood agreement below 80%
+C219,11B,unassigned,Barren,Barren,72.0,25,False,Neighbourhood agreement below 80%
+C220,11B,unassigned,Vegetation,Vegetation,50.0,20,False,Neighbourhood agreement below 80%
+C221,11B,unassigned,Vegetation,Vegetation,100.0,25,False,Check FCC imagery; prediction is preliminary
+C222,11B,unassigned,Barren,Barren,68.0,25,False,Neighbourhood agreement below 80%
+C223,11B,unassigned,Barren,Barren,76.0,25,False,Neighbourhood agreement below 80%
+C224,11B,unassigned,Barren,Barren,60.0,25,False,Neighbourhood agreement below 80%
+C225,11B,unassigned,Vegetation,Vegetation,48.0,25,False,Neighbourhood agreement below 80%
+C226,11B,unassigned,Vegetation,Vegetation,92.0,25,False,Check FCC imagery; prediction is preliminary
+C227,11B,unassigned,Vegetation,Vegetation,100.0,25,False,Check FCC imagery; prediction is preliminary
+C228,11B,unassigned,Barren,Barren,52.0,25,False,Neighbourhood agreement below 80%
+C229,11B,unassigned,Barren,Vegetation,72.0,25,False,Neighbourhood agreement below 80%
+C230,11B,unassigned,Vegetation,Vegetation,52.0,25,False,Neighbourhood agreement below 80%
+C231,11B,unassigned,Vegetation,Barren,68.0,25,False,Neighbourhood agreement below 80%
+C232,11B,unassigned,Built-up,Vegetation,56.0,25,False,Neighbourhood agreement below 80%
+C233,13,unassigned,Barren,Vegetation,96.0,25,False,Check FCC imagery; prediction is preliminary
+C234,13,unassigned,Vegetation,Vegetation,96.0,25,False,Check FCC imagery; prediction is preliminary
+C235,13,unassigned,Vegetation,Vegetation,96.0,25,False,Check FCC imagery; prediction is preliminary
+C236,13,unassigned,Vegetation,Vegetation,64.0,25,False,Neighbourhood agreement below 80%
+C237,13,unassigned,Barren,Barren,56.0,25,False,Neighbourhood agreement below 80%
+C238,13,unassigned,Vegetation,Vegetation,88.0,25,False,Check FCC imagery; prediction is preliminary
+C239,13,unassigned,Vegetation,Vegetation,88.0,25,False,Check FCC imagery; prediction is preliminary
+C240,13,unassigned,Vegetation,Vegetation,92.0,25,False,Check FCC imagery; prediction is preliminary
+C241,13,unassigned,Barren,Vegetation,52.0,25,False,Neighbourhood agreement below 80%
+C242,13,unassigned,Vegetation,Vegetation,88.0,25,False,Check FCC imagery; prediction is preliminary
+C243,13,unassigned,Vegetation,Vegetation,100.0,25,False,Check FCC imagery; prediction is preliminary
+C244,13,unassigned,Barren,Barren,68.0,25,False,Neighbourhood agreement below 80%
+C245,13,unassigned,Vegetation,Vegetation,60.0,25,False,Neighbourhood agreement below 80%
+C246,13,unassigned,Vegetation,Vegetation,92.0,25,False,Check FCC imagery; prediction is preliminary
+C247,13,unassigned,Barren,Barren,68.0,25,False,Neighbourhood agreement below 80%
+C248,13,unassigned,Vegetation,Vegetation,100.0,25,False,Check FCC imagery; prediction is preliminary
+C249,13,unassigned,Vegetation,Vegetation,100.0,25,False,Check FCC imagery; prediction is preliminary
+C250,13,unassigned,Vegetation,Vegetation,88.0,25,False,Check FCC imagery; prediction is preliminary
